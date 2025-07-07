@@ -1,0 +1,2 @@
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:355: UserWarning: Unbuilt egg for carla-ad-agent 0.0.0 (/home/peash/sd_car/build/carla_ad_agent/src)
+  self.local_index = Environment(self.shadow_path + sys.path)

@@ -1,0 +1,1 @@
+/home/peash/sd_car/build/carla_msgs/ament_cmake_environment_hooks/local_setup.sh

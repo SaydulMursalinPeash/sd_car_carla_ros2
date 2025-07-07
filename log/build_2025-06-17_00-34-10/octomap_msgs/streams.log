@@ -1,0 +1,337 @@
+[0.460s] Invoking command in '/home/peash/sd_car/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake /home/peash/sd_car/src/OctoMap-ROS2/octomap_msgs -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/octomap_msgs
+[1.200s] -- The C compiler identification is GNU 11.4.0
+[1.200s] -- The CXX compiler identification is GNU 7.5.0
+[1.200s] -- Detecting C compiler ABI info
+[1.200s] -- Detecting C compiler ABI info - done
+[1.200s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.200s] -- Detecting C compile features
+[1.200s] -- Detecting C compile features - done
+[1.200s] -- Detecting CXX compiler ABI info
+[1.201s] -- Detecting CXX compiler ABI info - done
+[1.201s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.201s] -- Detecting CXX compile features
+[1.201s] -- Detecting CXX compile features - done
+[1.201s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.201s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.210s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.222s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.301s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.398s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.509s] -- Found std_msgs: 4.8.0 (/opt/ros/humble/share/std_msgs/cmake)
+[1.587s] -- Found geometry_msgs: 4.8.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.096s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.467s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.769s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.794s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.799s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.828s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.828s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.828s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.828s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.851s] -- Found PythonExtra: .so  
+[2.938s] -- Configuring done
+[2.972s] -- Generating done
+[2.981s] -- Build files have been written to: /home/peash/sd_car/build/octomap_msgs
+[3.587s] Invoked command in '/home/peash/sd_car/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake /home/peash/sd_car/src/OctoMap-ROS2/octomap_msgs -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/octomap_msgs
+[3.589s] Invoking command in '/home/peash/sd_car/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/octomap_msgs -- -j16 -l16
+[3.646s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.659s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.668s] [  3%] Built target ament_cmake_python_copy_octomap_msgs
+[3.932s] running egg_info
+[3.933s] creating octomap_msgs.egg-info
+[3.933s] writing octomap_msgs.egg-info/PKG-INFO
+[3.933s] writing dependency_links to octomap_msgs.egg-info/dependency_links.txt
+[3.934s] writing top-level names to octomap_msgs.egg-info/top_level.txt
+[3.934s] writing manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[3.935s] reading manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[3.935s] writing manifest file 'octomap_msgs.egg-info/SOURCES.txt'
+[3.963s] [  3%] Built target ament_cmake_python_build_octomap_msgs_egg
+[4.259s] [  3%] Built target octomap_msgs__cpp
+[4.274s] [  5%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[4.275s] [  7%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[4.277s] [  9%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.288s] [ 10%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap__functions.c.o[0m
+[4.288s] [ 12%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/msg/detail/octomap_with_pose__functions.c.o[0m
+[4.291s] [ 14%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/get_octomap__functions.c.o[0m
+[4.297s] [ 16%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_c.dir/rosidl_generator_c/octomap_msgs/srv/detail/bounding_box_query__functions.c.o[0m
+[4.407s] [ 18%] [32m[1mLinking C shared library liboctomap_msgs__rosidl_generator_c.so[0m
+[4.465s] [ 18%] Built target octomap_msgs__rosidl_generator_c
+[4.488s] [ 20%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.489s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.491s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.906s] [ 25%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/msg/octomap__type_support.cpp.o[0m
+[4.911s] [ 27%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/msg/octomap_with_pose__type_support.cpp.o[0m
+[4.913s] [ 29%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/srv/get_octomap__type_support.cpp.o[0m
+[4.913s] [ 30%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/octomap_msgs/srv/bounding_box_query__type_support.cpp.o[0m
+[4.968s] [ 34%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/msg/detail/octomap_with_pose__type_support.cpp.o[0m
+[4.968s] [ 36%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/srv/detail/bounding_box_query__type_support.cpp.o[0m
+[4.969s] [ 36%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/msg/detail/octomap__type_support.cpp.o[0m
+[4.976s] [ 38%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/octomap_msgs/srv/detail/get_octomap__type_support.cpp.o[0m
+[5.006s] [ 41%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/msg/detail/dds_fastrtps/octomap__type_support.cpp.o[0m
+[5.009s] [ 43%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/srv/detail/dds_fastrtps/bounding_box_query__type_support.cpp.o[0m
+[5.011s] [ 43%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/msg/detail/dds_fastrtps/octomap_with_pose__type_support.cpp.o[0m
+[5.017s] [ 45%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/octomap_msgs/srv/detail/dds_fastrtps/get_octomap__type_support.cpp.o[0m
+[5.182s] [ 47%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/msg/octomap_with_pose__type_support.cpp.o[0m
+[5.184s] [ 49%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/msg/octomap__type_support.cpp.o[0m
+[5.244s] [ 50%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/msg/detail/octomap__type_support_c.cpp.o[0m
+[5.290s] [ 52%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/msg/detail/octomap_with_pose__type_support_c.cpp.o[0m
+[5.304s] [ 54%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/srv/bounding_box_query__type_support.cpp.o[0m
+[5.327s] [ 56%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/srv/detail/bounding_box_query__type_support_c.cpp.o[0m
+[5.363s] [ 58%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/octomap_msgs/srv/get_octomap__type_support.cpp.o[0m
+[5.364s] [ 60%] [32mBuilding CXX object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/octomap_msgs/srv/detail/get_octomap__type_support_c.cpp.o[0m
+[5.397s] [ 61%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/msg/detail/octomap_with_pose__type_support.c.o[0m
+[5.401s] [ 63%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/msg/detail/octomap__type_support.c.o[0m
+[5.409s] [ 65%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/srv/detail/bounding_box_query__type_support.c.o[0m
+[5.419s] [ 67%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_cpp.so[0m
+[5.464s] [ 69%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_c.so[0m
+[5.480s] [ 70%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/octomap_msgs/srv/detail/get_octomap__type_support.c.o[0m
+[5.522s] [ 70%] Built target octomap_msgs__rosidl_typesupport_cpp
+[5.534s] [ 70%] Built target octomap_msgs__rosidl_typesupport_c
+[5.566s] [ 72%] [32m[1mLinking C shared library liboctomap_msgs__rosidl_typesupport_introspection_c.so[0m
+[5.615s] [ 74%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[5.640s] [ 74%] Built target octomap_msgs__rosidl_typesupport_introspection_c
+[5.646s] [ 76%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.709s] [ 76%] Built target octomap_msgs__rosidl_typesupport_introspection_cpp
+[5.727s] [ 78%] [32m[1mLinking CXX shared library liboctomap_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[5.728s] [ 78%] Built target octomap_msgs__rosidl_typesupport_fastrtps_cpp
+[5.808s] [ 78%] Built target octomap_msgs__rosidl_typesupport_fastrtps_c
+[5.828s] [ 78%] Built target octomap_msgs
+[5.849s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.495s] [ 80%] Built target octomap_msgs__py
+[6.516s] [ 85%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/msg/_octomap_s.c.o[0m
+[6.516s] [ 85%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/srv/_bounding_box_query_s.c.o[0m
+[6.516s] [ 85%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/msg/_octomap_with_pose_s.c.o[0m
+[6.521s] [ 87%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_generator_py.dir/rosidl_generator_py/octomap_msgs/srv/_get_octomap_s.c.o[0m
+[6.621s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/octomap_msgs/liboctomap_msgs__rosidl_generator_py.so[0m
+[6.657s] [ 89%] Built target octomap_msgs__rosidl_generator_py
+[6.676s] [ 92%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.676s] [ 92%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.677s] [ 94%] [32mBuilding C object CMakeFiles/octomap_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[6.766s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.766s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.766s] [100%] [32m[1mLinking C shared library rosidl_generator_py/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.805s] [100%] Built target octomap_msgs__rosidl_typesupport_c__pyext
+[6.805s] [100%] Built target octomap_msgs__rosidl_typesupport_introspection_c__pyext
+[6.808s] [100%] Built target octomap_msgs__rosidl_typesupport_fastrtps_c__pyext
+[6.818s] Invoked command in '/home/peash/sd_car/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/octomap_msgs -- -j16 -l16
+[6.820s] Invoking command in '/home/peash/sd_car/build/octomap_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/octomap_msgs
+[6.827s] -- Install configuration: ""
+[6.827s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/ament_index/resource_index/rosidl_interfaces/octomap_msgs
+[6.827s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.827s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[6.827s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/get_octomap.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/bounding_box_query.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__functions.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__functions.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__struct.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__functions.c
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__struct.h
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__functions.c
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[6.828s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_generator_c__visibility_control.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__struct.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__functions.c
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__functions.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__functions.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__struct.h
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__functions.c
+[6.829s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap_with_pose.h
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/library_path.sh
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/library_path.dsv
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_c.so
+[6.830s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_c.so" to ""
+[6.830s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.830s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[6.830s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_fastrtps_c.h
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_fastrtps_c.h
+[6.830s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.830s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[6.830s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_fastrtps_c.h
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_fastrtps_c.h
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_c.so
+[6.831s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[6.831s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.831s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[6.831s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_introspection_c.h
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.c
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.c
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_introspection_c.h
+[6.831s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.831s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[6.831s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.c
+[6.832s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_introspection_c.h
+[6.832s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.c
+[6.832s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_introspection_c.h
+[6.832s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_c.so
+[6.832s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_c.so" to ""
+[6.832s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_c.so
+[6.832s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_c.so" to ""
+[6.832s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.832s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/get_octomap.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/bounding_box_query.hpp
+[6.833s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__traits.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__struct.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__traits.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__builder.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__struct.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__builder.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.hpp
+[6.833s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.hpp
+[6.834s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[6.834s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__traits.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__struct.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__builder.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__builder.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__struct.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__traits.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.834s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap_with_pose.hpp
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/octomap.hpp
+[6.835s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.835s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[6.835s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_fastrtps_cpp.hpp
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/dds_fastrtps
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_fastrtps_cpp.hpp
+[6.835s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.835s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_fastrtps_cpp.hpp
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/dds_fastrtps
+[6.835s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so
+[6.836s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.836s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.836s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv
+[6.836s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__rosidl_typesupport_introspection_cpp.hpp
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__type_support.cpp
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/bounding_box_query__type_support.cpp
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/srv/detail/get_octomap__rosidl_typesupport_introspection_cpp.hpp
+[6.836s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg
+[6.836s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__rosidl_typesupport_introspection_cpp.hpp
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__rosidl_typesupport_introspection_cpp.hpp
+[6.836s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap__type_support.cpp
+[6.837s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/msg/detail/octomap_with_pose__type_support.cpp
+[6.837s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_cpp.so
+[6.837s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[6.837s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_cpp.so
+[6.837s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_typesupport_cpp.so" to ""
+[6.837s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/pythonpath.sh
+[6.837s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/pythonpath.dsv
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.0-py3.10.egg-info
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.0-py3.10.egg-info/dependency_links.txt
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.0-py3.10.egg-info/top_level.txt
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.0-py3.10.egg-info/PKG-INFO
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs-2.0.0-py3.10.egg-info/SOURCES.txt
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/liboctomap_msgs__rosidl_generator_py.so
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.838s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/__init__.py
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_bounding_box_query_s.c
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_get_octomap.py
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_bounding_box_query.py
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_get_octomap_s.c
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/__init__.py
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg
+[6.839s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_with_pose.py
+[6.840s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/__init__.py
+[6.840s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_with_pose_s.c
+[6.840s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap.py
+[6.840s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_s.c
+[6.840s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/_octomap_msgs_s.ep.rosidl_typesupport_c.c
+[6.875s] Listing '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs'...
+[6.875s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/__init__.py'...
+[6.875s] Listing '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg'...
+[6.875s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/__init__.py'...
+[6.876s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap.py'...
+[6.876s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/msg/_octomap_with_pose.py'...
+[6.876s] Listing '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv'...
+[6.876s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/__init__.py'...
+[6.876s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_bounding_box_query.py'...
+[6.876s] Compiling '/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/srv/_get_octomap.py'...
+[6.880s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.880s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.880s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.881s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.881s] -- Installing: /home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.881s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/local/lib/python3.10/dist-packages/octomap_msgs/octomap_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.881s] -- Installing: /home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_py.so
+[6.881s] -- Set runtime path of "/home/peash/sd_car/install/octomap_msgs/lib/liboctomap_msgs__rosidl_generator_py.so" to ""
+[6.882s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/msg/Octomap.idl
+[6.882s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.idl
+[6.882s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.idl
+[6.882s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.idl
+[6.882s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/msg/Octomap.msg
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/msg/OctomapWithPose.msg
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery.srv
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery_Request.msg
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/BoundingBoxQuery_Response.msg
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap.srv
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap_Request.msg
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/srv/GetOctomap_Response.msg
+[6.883s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs
+[6.883s] -- Up-to-date: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs
+[6.883s] -- Installing: /home/peash/sd_car/install/octomap_msgs/include/octomap_msgs/octomap_msgs/conversions.h
+[6.884s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/ament_index/resource_index/package_run_dependencies/octomap_msgs
+[6.884s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/ament_index/resource_index/parent_prefix_path/octomap_msgs
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/ament_prefix_path.sh
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/ament_prefix_path.dsv
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/path.sh
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/environment/path.dsv
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/local_setup.bash
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/local_setup.sh
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/local_setup.zsh
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/local_setup.dsv
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/package.dsv
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/ament_index/resource_index/packages/octomap_msgs
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cExport-noconfig.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_cppExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[6.887s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cppExport.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_pyExport.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/export_octomap_msgs__rosidl_generator_pyExport-noconfig.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake-extras.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.888s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.889s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[6.890s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[6.890s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.890s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.890s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgsConfig.cmake
+[6.890s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/cmake/octomap_msgsConfig-version.cmake
+[6.890s] -- Installing: /home/peash/sd_car/install/octomap_msgs/share/octomap_msgs/package.xml
+[6.892s] Invoked command in '/home/peash/sd_car/build/octomap_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/octomap_msgs

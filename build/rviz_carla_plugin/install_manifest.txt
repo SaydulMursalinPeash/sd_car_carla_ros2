@@ -1,0 +1,1 @@
+/home/peash/sd_car/install/rviz_carla_plugin/lib/librviz_carla_plugin.so

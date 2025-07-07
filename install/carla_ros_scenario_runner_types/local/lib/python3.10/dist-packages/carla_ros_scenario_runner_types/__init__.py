@@ -1,0 +1,1 @@
+/home/peash/sd_car/build/carla_ros_scenario_runner_types/rosidl_generator_py/carla_ros_scenario_runner_types/__init__.py

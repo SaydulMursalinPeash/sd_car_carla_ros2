@@ -1,0 +1,3 @@
+/home/peash/sd_car/build/carla_waypoint_types/rosidl_adapter/carla_waypoint_types:msg/CarlaWaypoint.idl
+/home/peash/sd_car/build/carla_waypoint_types/rosidl_adapter/carla_waypoint_types:srv/GetWaypoint.idl
+/home/peash/sd_car/build/carla_waypoint_types/rosidl_adapter/carla_waypoint_types:srv/GetActorWaypoint.idl

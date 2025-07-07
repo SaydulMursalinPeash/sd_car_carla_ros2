@@ -1,0 +1,10 @@
+{
+  "package_name": "carla_ackermann_msgs",
+  "non_idl_tuples": [
+    "/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_msgs:msg/EgoVehicleControlInfo.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_msgs:msg/EgoVehicleControlCurrent.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_msgs:msg/EgoVehicleControlMaxima.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_msgs:msg/EgoVehicleControlStatus.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_msgs:msg/EgoVehicleControlTarget.msg"
+  ]
+}

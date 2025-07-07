@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/peash/sd_car/install/carla_waypoint_types/include/**",
+        "/home/peash/sd_car/install/carla_ros_scenario_runner_types/include/**",
+        "/home/peash/sd_car/install/carla_ackermann_msgs/include/**",
+        "/home/peash/sd_car/install/carla_msgs/include/**",
+        "/home/peash/sim_ws/install/gz_ros2_control/include/**",
+        "/home/peash/sim_ws/install/amlb_nav2_planner/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/peash/sd_car/src/carla_ros/pcl_recorder/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

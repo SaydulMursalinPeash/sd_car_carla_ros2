@@ -1,0 +1,1 @@
+/home/peash/sd_car/build/pcl_recorder/ament_cmake_core/pcl_recorderConfig-version.cmake

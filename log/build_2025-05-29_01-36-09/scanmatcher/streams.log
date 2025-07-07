@@ -1,0 +1,159 @@
+[0.008s] Invoking command in '/home/peash/sd_car/build/scanmatcher': AMENT_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:/home/peash/sd_car/install/sdv_slam:/home/peash/sd_car/install/carla_ad_demo:/home/peash/sd_car/install/rviz_carla_plugin:/home/peash/sd_car/install/pcl_recorder:/home/peash/sd_car/install/carla_waypoint_types:/home/peash/sd_car/install/carla_ros_scenario_runner_types:/home/peash/sd_car/install/carla_ackermann_msgs:/home/peash/sd_car/install/carla_msgs:/home/peash/sim_ws/install/ign_ros2_control_demos:/home/peash/sim_ws/install/ign_ros2_control:/home/peash/sim_ws/install/gz_ros2_control_tests:/home/peash/sim_ws/install/gz_ros2_control_demos:/home/peash/sim_ws/install/gz_ros2_control:/home/peash/sim_ws/install/amlb_nav2_planner:/home/peash/sim_ws/install/W25:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble LD_LIBRARY_PATH=/home/peash/sd_car/install/lidarslam_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/peash/sd_car/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/peash/sd_car/src/lidarslam_ros2/scanmatcher -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/scanmatcher
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.074s] -- The CXX compiler identification is GNU 7.5.0
+[0.079s] -- Detecting C compiler ABI info
+[0.120s] -- Detecting C compiler ABI info - done
+[0.124s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.124s] -- Detecting C compile features
+[0.124s] -- Detecting C compile features - done
+[0.126s] -- Detecting CXX compiler ABI info
+[0.176s] -- Detecting CXX compiler ABI info - done
+[0.180s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.180s] -- Detecting CXX compile features
+[0.180s] -- Detecting CXX compile features - done
+[0.184s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.304s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.348s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.396s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.446s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.454s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.463s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.475s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.491s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.538s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.542s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.616s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.638s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.673s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.685s] -- Looking for pthread.h
+[0.729s] -- Looking for pthread.h - found
+[0.729s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.776s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.777s] -- Found Threads: TRUE  
+[0.816s] -- Found rclcpp_components: 16.0.12 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.842s] -- Found geometry_msgs: 4.8.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.851s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.863s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.875s] -- Found tf2_ros: 0.25.12 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.934s] -- Found tf2_sensor_msgs: 0.25.12 (/opt/ros/humble/share/tf2_sensor_msgs/cmake)
+[0.950s] -- Found tf2_geometry_msgs: 0.25.12 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[0.961s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.961s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.965s] -- Found tf2_eigen: 0.25.12 (/opt/ros/humble/share/tf2_eigen/cmake)
+[0.969s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.994s] -- Checking for module 'eigen3'
+[1.004s] --   Found eigen3, version 3.4.0
+[1.027s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.027s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.071s] -- Checking for module 'flann'
+[1.081s] --   Found flann, version 1.9.1
+[1.111s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.111s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.713s] -- Checking for module 'libusb-1.0'
+[1.724s] --   Found libusb-1.0, version 1.0.25
+[1.750s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.750s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.790s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.876s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.880s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.883s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.968s] -- Found Qhull version 8.0.2
+[2.052s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.133s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.133s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.134s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.134s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.135s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.136s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.136s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.136s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.136s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.137s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.137s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.138s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.139s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.139s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.140s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.140s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.141s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.141s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.142s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.143s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.143s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.143s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.143s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.144s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.144s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.146s] -- Found lidarslam_msgs: 0.0.0 (/home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake)
+[2.157s] -- Found ndt_omp_ros2: 0.0.0 (/home/peash/sd_car/install/ndt_omp_ros2/share/ndt_omp_ros2/cmake)
+[2.158s] [33mCMake Warning (dev) at CMakeLists.txt:36 (find_package):
+[2.158s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[2.158s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[2.158s]   command to set the policy and suppress this warning.
+[2.158s] 
+[2.158s]   CMake variable PCL_ROOT is set to:
+[2.158s] 
+[2.158s]     /usr
+[2.158s] 
+[2.158s]   For compatibility, CMake is ignoring the variable.
+[2.158s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.158s] [0m
+[2.317s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[2.375s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[2.375s] -- Found OpenMP: TRUE (found version "4.5")  
+[2.380s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.442s] -- Configuring done
+[2.477s] -- Generating done
+[2.486s] -- Build files have been written to: /home/peash/sd_car/build/scanmatcher
+[2.499s] Invoked command in '/home/peash/sd_car/build/scanmatcher' returned '0': AMENT_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:/home/peash/sd_car/install/sdv_slam:/home/peash/sd_car/install/carla_ad_demo:/home/peash/sd_car/install/rviz_carla_plugin:/home/peash/sd_car/install/pcl_recorder:/home/peash/sd_car/install/carla_waypoint_types:/home/peash/sd_car/install/carla_ros_scenario_runner_types:/home/peash/sd_car/install/carla_ackermann_msgs:/home/peash/sd_car/install/carla_msgs:/home/peash/sim_ws/install/ign_ros2_control_demos:/home/peash/sim_ws/install/ign_ros2_control:/home/peash/sim_ws/install/gz_ros2_control_tests:/home/peash/sim_ws/install/gz_ros2_control_demos:/home/peash/sim_ws/install/gz_ros2_control:/home/peash/sim_ws/install/amlb_nav2_planner:/home/peash/sim_ws/install/W25:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble LD_LIBRARY_PATH=/home/peash/sd_car/install/lidarslam_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/peash/sd_car/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/peash/sd_car/src/lidarslam_ros2/scanmatcher -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/scanmatcher
+[2.500s] Invoking command in '/home/peash/sd_car/build/scanmatcher': AMENT_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:/home/peash/sd_car/install/sdv_slam:/home/peash/sd_car/install/carla_ad_demo:/home/peash/sd_car/install/rviz_carla_plugin:/home/peash/sd_car/install/pcl_recorder:/home/peash/sd_car/install/carla_waypoint_types:/home/peash/sd_car/install/carla_ros_scenario_runner_types:/home/peash/sd_car/install/carla_ackermann_msgs:/home/peash/sd_car/install/carla_msgs:/home/peash/sim_ws/install/ign_ros2_control_demos:/home/peash/sim_ws/install/ign_ros2_control:/home/peash/sim_ws/install/gz_ros2_control_tests:/home/peash/sim_ws/install/gz_ros2_control_demos:/home/peash/sim_ws/install/gz_ros2_control:/home/peash/sim_ws/install/amlb_nav2_planner:/home/peash/sim_ws/install/W25:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble LD_LIBRARY_PATH=/home/peash/sd_car/install/lidarslam_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/peash/sd_car/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/peash/sd_car/build/scanmatcher -- -j16 -l16
+[2.538s] [ 25%] [32mBuilding CXX object CMakeFiles/scanmatcher_component.dir/src/scanmatcher_component.cpp.o[0m
+[5.495s] In file included from [01m[K/home/peash/sd_car/src/lidarslam_ros2/scanmatcher/include/scanmatcher/scanmatcher_component.h:47:0[m[K,
+[5.495s]                  from [01m[K/home/peash/sd_car/src/lidarslam_ros2/scanmatcher/src/scanmatcher_component.cpp:1[m[K:
+[5.495s] [01m[K/opt/ros/humble/include/tf2_sensor_msgs/tf2_sensor_msgs.hpp:42:32:[m[K [01;35m[Kwarning: [m[Kunknown option after ‘[01m[K#pragma GCC diagnostic[m[K’ kind [[01;35m[K-Wpragmas[m[K]
+[5.495s]  #pragma GCC diagnostic ignored [01;35m[K"-Wclass-memaccess"[m[K
+[5.495s]                                 [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[43.684s] [ 50%] [32m[1mLinking CXX shared library libscanmatcher_component.so[0m
+[44.515s] [ 50%] Built target scanmatcher_component
+[44.531s] [ 75%] [32mBuilding CXX object CMakeFiles/scanmatcher_node.dir/src/scanmatcher_node.cpp.o[0m
+[47.491s] In file included from [01m[K/home/peash/sd_car/src/lidarslam_ros2/scanmatcher/include/scanmatcher/scanmatcher_component.h:47:0[m[K,
+[47.491s]                  from [01m[K/home/peash/sd_car/src/lidarslam_ros2/scanmatcher/src/scanmatcher_node.cpp:1[m[K:
+[47.491s] [01m[K/opt/ros/humble/include/tf2_sensor_msgs/tf2_sensor_msgs.hpp:42:32:[m[K [01;35m[Kwarning: [m[Kunknown option after ‘[01m[K#pragma GCC diagnostic[m[K’ kind [[01;35m[K-Wpragmas[m[K]
+[47.491s]  #pragma GCC diagnostic ignored [01;35m[K"-Wclass-memaccess"[m[K
+[47.491s]                                 [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[52.838s] [100%] [32m[1mLinking CXX executable scanmatcher_node[0m
+[53.127s] [100%] Built target scanmatcher_node
+[53.136s] Invoked command in '/home/peash/sd_car/build/scanmatcher' returned '0': AMENT_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:/home/peash/sd_car/install/sdv_slam:/home/peash/sd_car/install/carla_ad_demo:/home/peash/sd_car/install/rviz_carla_plugin:/home/peash/sd_car/install/pcl_recorder:/home/peash/sd_car/install/carla_waypoint_types:/home/peash/sd_car/install/carla_ros_scenario_runner_types:/home/peash/sd_car/install/carla_ackermann_msgs:/home/peash/sd_car/install/carla_msgs:/home/peash/sim_ws/install/ign_ros2_control_demos:/home/peash/sim_ws/install/ign_ros2_control:/home/peash/sim_ws/install/gz_ros2_control_tests:/home/peash/sim_ws/install/gz_ros2_control_demos:/home/peash/sim_ws/install/gz_ros2_control:/home/peash/sim_ws/install/amlb_nav2_planner:/home/peash/sim_ws/install/W25:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble LD_LIBRARY_PATH=/home/peash/sd_car/install/lidarslam_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/peash/sd_car/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/peash/sd_car/build/scanmatcher -- -j16 -l16
+[53.137s] Invoking command in '/home/peash/sd_car/build/scanmatcher': AMENT_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:/home/peash/sd_car/install/sdv_slam:/home/peash/sd_car/install/carla_ad_demo:/home/peash/sd_car/install/rviz_carla_plugin:/home/peash/sd_car/install/pcl_recorder:/home/peash/sd_car/install/carla_waypoint_types:/home/peash/sd_car/install/carla_ros_scenario_runner_types:/home/peash/sd_car/install/carla_ackermann_msgs:/home/peash/sd_car/install/carla_msgs:/home/peash/sim_ws/install/ign_ros2_control_demos:/home/peash/sim_ws/install/ign_ros2_control:/home/peash/sim_ws/install/gz_ros2_control_tests:/home/peash/sim_ws/install/gz_ros2_control_demos:/home/peash/sim_ws/install/gz_ros2_control:/home/peash/sim_ws/install/amlb_nav2_planner:/home/peash/sim_ws/install/W25:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble LD_LIBRARY_PATH=/home/peash/sd_car/install/lidarslam_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/peash/sd_car/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/peash/sd_car/build/scanmatcher
+[53.142s] -- Install configuration: "Release"
+[53.142s] -- Execute custom install script
+[53.142s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/environment/library_path.sh
+[53.148s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/environment/library_path.dsv
+[53.154s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/include/scanmatcher/lidar_undistortion.hpp
+[53.160s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/include/scanmatcher/scanmatcher_component.h
+[53.166s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/launch/mapping_car.launch.py
+[53.172s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/launch/mapping_robot.launch.py
+[53.178s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/param/mapping_car.yaml
+[53.183s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/param/mapping_robot.yaml
+[53.189s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/lib/libscanmatcher_component.so
+[53.195s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/lib/scanmatcher/scanmatcher_node
+[53.201s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/ament_index/resource_index/package_run_dependencies/scanmatcher
+[53.206s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/ament_index/resource_index/parent_prefix_path/scanmatcher
+[53.212s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/environment/ament_prefix_path.sh
+[53.218s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/environment/ament_prefix_path.dsv
+[53.223s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/environment/path.sh
+[53.229s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/environment/path.dsv
+[53.234s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/local_setup.bash
+[53.239s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/local_setup.sh
+[53.245s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/local_setup.zsh
+[53.251s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/local_setup.dsv
+[53.256s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/package.dsv
+[53.262s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/ament_index/resource_index/packages/scanmatcher
+[53.267s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/ament_index/resource_index/rclcpp_components/scanmatcher
+[53.273s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/cmake/ament_cmake_export_libraries-extras.cmake
+[53.278s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/cmake/ament_cmake_export_include_directories-extras.cmake
+[53.285s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/cmake/ament_cmake_export_dependencies-extras.cmake
+[53.291s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake
+[53.297s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig-version.cmake
+[53.302s] -- Symlinking: /home/peash/sd_car/install/scanmatcher/share/scanmatcher/package.xml
+[53.309s] Invoked command in '/home/peash/sd_car/build/scanmatcher' returned '0': AMENT_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peash/sd_car/install/ndt_omp_ros2:/home/peash/sd_car/install/lidarslam_msgs:/home/peash/sd_car/install/sdv_slam:/home/peash/sd_car/install/carla_ad_demo:/home/peash/sd_car/install/rviz_carla_plugin:/home/peash/sd_car/install/pcl_recorder:/home/peash/sd_car/install/carla_waypoint_types:/home/peash/sd_car/install/carla_ros_scenario_runner_types:/home/peash/sd_car/install/carla_ackermann_msgs:/home/peash/sd_car/install/carla_msgs:/home/peash/sim_ws/install/ign_ros2_control_demos:/home/peash/sim_ws/install/ign_ros2_control:/home/peash/sim_ws/install/gz_ros2_control_tests:/home/peash/sim_ws/install/gz_ros2_control_demos:/home/peash/sim_ws/install/gz_ros2_control:/home/peash/sim_ws/install/amlb_nav2_planner:/home/peash/sim_ws/install/W25:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble LD_LIBRARY_PATH=/home/peash/sd_car/install/lidarslam_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/peash/sd_car/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/peash/sd_car/build/scanmatcher

@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/depth_to_pointcloud.dir/src/depth_pointcloud.cpp.o[0m
+[100%] [32m[1mLinking CXX executable depth_to_pointcloud[0m
+[100%] Built target depth_to_pointcloud
+-- Install configuration: ""
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/lib/depth_pointcloud/depth_to_pointcloud
+-- Set runtime path of "/home/peash/sd_car/install/depth_pointcloud/lib/depth_pointcloud/depth_to_pointcloud" to ""
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/ament_index/resource_index/package_run_dependencies/depth_pointcloud
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/ament_index/resource_index/parent_prefix_path/depth_pointcloud
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/ament_prefix_path.sh
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/ament_prefix_path.dsv
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/path.sh
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/path.dsv
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.bash
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.sh
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.zsh
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.dsv
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/package.dsv
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/ament_index/resource_index/packages/depth_pointcloud
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/cmake/depth_pointcloudConfig.cmake
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/cmake/depth_pointcloudConfig-version.cmake
+-- Installing: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/package.xml

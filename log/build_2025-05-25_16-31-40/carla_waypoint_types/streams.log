@@ -1,0 +1,270 @@
+[0.306s] Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake /home/peash/sd_car/src/carla-ros-bridge/carla_waypoint_types -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/carla_waypoint_types
+[0.463s] -- The C compiler identification is GNU 11.4.0
+[0.463s] -- The CXX compiler identification is GNU 7.5.0
+[0.463s] -- Detecting C compiler ABI info
+[0.463s] -- Detecting C compiler ABI info - done
+[0.463s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.463s] -- Detecting C compile features
+[0.463s] -- Detecting C compile features - done
+[0.463s] -- Detecting CXX compiler ABI info
+[0.490s] -- Detecting CXX compiler ABI info - done
+[0.495s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.495s] -- Detecting CXX compile features
+[0.495s] -- Detecting CXX compile features - done
+[0.497s] -- Found ros_environment: 3.2.2 (/opt/ros/humble/share/ros_environment/cmake)
+[0.499s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.601s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.645s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.679s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.716s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.721s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.729s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.739s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.753s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.797s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.021s] -- Found ament_cmake_cppcheck: 0.12.12 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[1.024s] -- Found ament_cmake_cpplint: 0.12.12 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[1.027s] -- Found ament_cmake_uncrustify: 0.12.12 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[1.029s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.349s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.464s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.481s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.483s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.502s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.502s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.502s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.502s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.517s] -- Found PythonExtra: .so  
+[1.571s] -- Found ament_cmake_flake8: 0.12.12 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[1.573s] -- Found ament_cmake_pep257: 0.12.12 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[1.577s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.590s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.591s] -- Added test 'lint_cmake' to check CMake code style
+[1.592s] -- Added test 'xmllint' to check XML markup files
+[1.594s] -- Configuring done
+[1.621s] -- Generating done
+[1.629s] -- Build files have been written to: /home/peash/sd_car/build/carla_waypoint_types
+[1.640s] Invoked command in '/home/peash/sd_car/build/carla_waypoint_types' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake /home/peash/sd_car/src/carla-ros-bridge/carla_waypoint_types -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/carla_waypoint_types
+[1.641s] Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_waypoint_types -- -j16 -l16
+[1.678s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.685s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.696s] [  4%] Built target ament_cmake_python_symlink_carla_waypoint_types
+[1.905s] running egg_info
+[1.906s] creating carla_waypoint_types.egg-info
+[1.906s] writing carla_waypoint_types.egg-info/PKG-INFO
+[1.906s] writing dependency_links to carla_waypoint_types.egg-info/dependency_links.txt
+[1.906s] writing top-level names to carla_waypoint_types.egg-info/top_level.txt
+[1.906s] writing manifest file 'carla_waypoint_types.egg-info/SOURCES.txt'
+[1.907s] reading manifest file 'carla_waypoint_types.egg-info/SOURCES.txt'
+[1.908s] writing manifest file 'carla_waypoint_types.egg-info/SOURCES.txt'
+[1.929s] [  4%] Built target ament_cmake_python_build_carla_waypoint_types_egg
+[2.004s] [ 10%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_generator_c.dir/rosidl_generator_c/carla_waypoint_types/srv/detail/get_actor_waypoint__functions.c.o[0m
+[2.005s] [ 10%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_generator_c.dir/rosidl_generator_c/carla_waypoint_types/msg/detail/carla_waypoint__functions.c.o[0m
+[2.005s] [ 10%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_generator_c.dir/rosidl_generator_c/carla_waypoint_types/srv/detail/get_waypoint__functions.c.o[0m
+[2.060s] [ 12%] [32m[1mLinking C shared library libcarla_waypoint_types__rosidl_generator_c.so[0m
+[2.075s] [ 12%] Built target carla_waypoint_types__cpp
+[2.084s] [ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.085s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.086s] [ 19%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.103s] [ 19%] Built target carla_waypoint_types__rosidl_generator_c
+[2.115s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.115s] [ 23%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.115s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.457s] [ 27%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/carla_waypoint_types/srv/get_actor_waypoint__type_support.cpp.o[0m
+[2.458s] [ 29%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/carla_waypoint_types/msg/carla_waypoint__type_support.cpp.o[0m
+[2.464s] [ 31%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/carla_waypoint_types/srv/get_waypoint__type_support.cpp.o[0m
+[2.465s] [ 34%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_c.dir/rosidl_typesupport_c/carla_waypoint_types/srv/get_waypoint__type_support.cpp.o[0m
+[2.465s] [ 36%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_c.dir/rosidl_typesupport_c/carla_waypoint_types/srv/get_actor_waypoint__type_support.cpp.o[0m
+[2.466s] [ 38%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_c.dir/rosidl_typesupport_c/carla_waypoint_types/msg/carla_waypoint__type_support.cpp.o[0m
+[2.526s] [ 40%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/carla_waypoint_types/msg/detail/carla_waypoint__type_support.cpp.o[0m
+[2.532s] [ 42%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/carla_waypoint_types/srv/detail/get_actor_waypoint__type_support.cpp.o[0m
+[2.534s] [ 44%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/carla_waypoint_types/srv/detail/get_waypoint__type_support.cpp.o[0m
+[2.553s] [ 46%] [32m[1mLinking CXX shared library libcarla_waypoint_types__rosidl_typesupport_c.so[0m
+[2.584s] [ 48%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/carla_waypoint_types/msg/detail/dds_fastrtps/carla_waypoint__type_support.cpp.o[0m
+[2.589s] [ 51%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/carla_waypoint_types/srv/detail/dds_fastrtps/get_waypoint__type_support.cpp.o[0m
+[2.596s] [ 53%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/carla_waypoint_types/srv/detail/dds_fastrtps/get_actor_waypoint__type_support.cpp.o[0m
+[2.607s] [ 55%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__type_support_c.cpp.o[0m
+[2.609s] [ 57%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/carla_waypoint_types/srv/detail/get_waypoint__type_support_c.cpp.o[0m
+[2.628s] [ 59%] [32mBuilding CXX object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/carla_waypoint_types/srv/detail/get_actor_waypoint__type_support_c.cpp.o[0m
+[2.644s] [ 61%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/carla_waypoint_types/srv/detail/get_actor_waypoint__type_support.c.o[0m
+[2.644s] [ 63%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/carla_waypoint_types/srv/detail/get_waypoint__type_support.c.o[0m
+[2.648s] [ 65%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/carla_waypoint_types/msg/detail/carla_waypoint__type_support.c.o[0m
+[2.716s] [ 65%] Built target carla_waypoint_types__rosidl_typesupport_c
+[2.765s] [ 68%] [32m[1mLinking C shared library libcarla_waypoint_types__rosidl_typesupport_introspection_c.so[0m
+[2.860s] [ 68%] Built target carla_waypoint_types__rosidl_typesupport_introspection_c
+[3.107s] [ 70%] [32m[1mLinking CXX shared library libcarla_waypoint_types__rosidl_typesupport_cpp.so[0m
+[3.152s] [ 72%] [32m[1mLinking CXX shared library libcarla_waypoint_types__rosidl_typesupport_introspection_cpp.so[0m
+[3.154s] [ 72%] Built target carla_waypoint_types__rosidl_typesupport_cpp
+[3.190s] [ 74%] [32m[1mLinking CXX shared library libcarla_waypoint_types__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.207s] [ 76%] [32m[1mLinking CXX shared library libcarla_waypoint_types__rosidl_typesupport_fastrtps_c.so[0m
+[3.207s] [ 76%] Built target carla_waypoint_types__rosidl_typesupport_introspection_cpp
+[3.248s] [ 76%] Built target carla_waypoint_types__rosidl_typesupport_fastrtps_cpp
+[3.265s] [ 76%] Built target carla_waypoint_types__rosidl_typesupport_fastrtps_c
+[3.288s] [ 76%] Built target carla_waypoint_types
+[3.308s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.874s] [ 78%] Built target carla_waypoint_types__py
+[3.895s] [ 80%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_generator_py.dir/rosidl_generator_py/carla_waypoint_types/msg/_carla_waypoint_s.c.o[0m
+[3.896s] [ 82%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_generator_py.dir/rosidl_generator_py/carla_waypoint_types/srv/_get_actor_waypoint_s.c.o[0m
+[3.897s] [ 85%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_generator_py.dir/rosidl_generator_py/carla_waypoint_types/srv/_get_waypoint_s.c.o[0m
+[4.019s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/carla_waypoint_types/libcarla_waypoint_types__rosidl_generator_py.so[0m
+[4.065s] [ 87%] Built target carla_waypoint_types__rosidl_generator_py
+[4.086s] [ 89%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/carla_waypoint_types/_carla_waypoint_types_s.ep.rosidl_typesupport_c.c.o[0m
+[4.086s] [ 91%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/carla_waypoint_types/_carla_waypoint_types_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.087s] [ 93%] [32mBuilding C object CMakeFiles/carla_waypoint_types__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/carla_waypoint_types/_carla_waypoint_types_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.198s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.206s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.211s] [100%] [32m[1mLinking C shared library rosidl_generator_py/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.252s] [100%] Built target carla_waypoint_types__rosidl_typesupport_c__pyext
+[4.271s] [100%] Built target carla_waypoint_types__rosidl_typesupport_fastrtps_c__pyext
+[4.275s] [100%] Built target carla_waypoint_types__rosidl_typesupport_introspection_c__pyext
+[4.302s] Invoked command in '/home/peash/sd_car/build/carla_waypoint_types' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_waypoint_types -- -j16 -l16
+[4.315s] Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/carla_waypoint_types
+[4.356s] -- Install configuration: ""
+[4.356s] -- Execute custom install script
+[4.357s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/ament_index/resource_index/rosidl_interfaces/carla_waypoint_types
+[4.383s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/carla_waypoint.h
+[4.394s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__functions.h
+[4.405s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__struct.h
+[4.416s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__type_support.h
+[4.426s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/rosidl_generator_c__visibility_control.h
+[4.440s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__functions.h
+[4.450s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__struct.h
+[4.469s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__type_support.h
+[4.487s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__functions.h
+[4.506s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__struct.h
+[4.520s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__type_support.h
+[4.532s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/get_actor_waypoint.h
+[4.541s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/get_waypoint.h
+[4.552s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/library_path.sh
+[4.564s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/library_path.dsv
+[4.576s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h
+[4.587s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.599s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__rosidl_typesupport_fastrtps_c.h
+[4.611s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__rosidl_typesupport_fastrtps_c.h
+[4.622s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/carla_waypoint.hpp
+[4.634s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__builder.hpp
+[4.645s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__struct.hpp
+[4.664s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__traits.hpp
+[4.678s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__type_support.hpp
+[4.689s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.699s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__builder.hpp
+[4.710s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__struct.hpp
+[4.724s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__traits.hpp
+[4.741s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__type_support.hpp
+[4.756s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__builder.hpp
+[4.766s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__struct.hpp
+[4.777s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__traits.hpp
+[4.792s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__type_support.hpp
+[4.812s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/get_actor_waypoint.hpp
+[4.824s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/get_waypoint.hpp
+[4.837s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_cpp.hpp
+[4.849s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.858s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__rosidl_typesupport_fastrtps_cpp.hpp
+[4.868s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__rosidl_typesupport_fastrtps_cpp.hpp
+[4.877s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_introspection_c.h
+[4.886s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.900s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__rosidl_typesupport_introspection_c.h
+[4.930s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__rosidl_typesupport_introspection_c.h
+[4.948s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_introspection_cpp.hpp
+[4.963s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_actor_waypoint__rosidl_typesupport_introspection_cpp.hpp
+[4.982s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/include/carla_waypoint_types/carla_waypoint_types/srv/detail/get_waypoint__rosidl_typesupport_introspection_cpp.hpp
+[5.001s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/pythonpath.sh
+[5.017s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/pythonpath.dsv
+[5.037s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types-0.1.0-py3.10.egg-info/PKG-INFO
+[5.047s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types-0.1.0-py3.10.egg-info/SOURCES.txt
+[5.065s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types-0.1.0-py3.10.egg-info/dependency_links.txt
+[5.077s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types-0.1.0-py3.10.egg-info/top_level.txt
+[5.090s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/__init__.py
+[5.103s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/_carla_waypoint_types_s.ep.rosidl_typesupport_c.c
+[5.119s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/_carla_waypoint_types_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.129s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/_carla_waypoint_types_s.ep.rosidl_typesupport_introspection_c.c
+[5.144s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.167s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.182s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.190s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/libcarla_waypoint_types__rosidl_generator_py.so
+[5.202s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/msg/__init__.py
+[5.215s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/msg/_carla_waypoint.py
+[5.224s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/msg/_carla_waypoint_s.c
+[5.232s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/__init__.py
+[5.245s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/_get_actor_waypoint.py
+[5.254s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/_get_actor_waypoint_s.c
+[5.266s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/_get_waypoint.py
+[5.289s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/_get_waypoint_s.c
+[5.298s] -- Up-to-date symlink: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.298s] -- Up-to-date symlink: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.299s] -- Up-to-date symlink: /home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/carla_waypoint_types_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.299s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/msg/CarlaWaypoint.idl
+[5.309s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetWaypoint.idl
+[5.320s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetActorWaypoint.idl
+[5.341s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/msg/CarlaWaypoint.msg
+[5.362s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetWaypoint.srv
+[5.385s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetWaypoint_Request.msg
+[5.419s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetWaypoint_Response.msg
+[5.435s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetActorWaypoint.srv
+[5.454s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetActorWaypoint_Request.msg
+[5.475s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/srv/GetActorWaypoint_Response.msg
+[5.494s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/ament_index/resource_index/package_run_dependencies/carla_waypoint_types
+[5.512s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/ament_index/resource_index/parent_prefix_path/carla_waypoint_types
+[5.537s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/ament_prefix_path.sh
+[5.555s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/ament_prefix_path.dsv
+[5.573s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/path.sh
+[5.593s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/environment/path.dsv
+[5.620s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/local_setup.bash
+[5.642s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/local_setup.sh
+[5.662s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/local_setup.zsh
+[5.688s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/local_setup.dsv
+[5.700s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/package.dsv
+[5.707s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/ament_index/resource_index/packages/carla_waypoint_types
+[5.722s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/rosidl_cmake-extras.cmake
+[5.738s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.756s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.779s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/ament_cmake_export_libraries-extras.cmake
+[5.796s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/ament_cmake_export_targets-extras.cmake
+[5.815s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.833s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.852s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_typesConfig.cmake
+[5.871s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_typesConfig-version.cmake
+[5.888s] -- Symlinking: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/package.xml
+[5.917s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_generator_c.so
+[5.917s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_generator_c.so" to ""
+[5.917s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_fastrtps_c.so
+[5.917s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_fastrtps_c.so" to ""
+[5.917s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_fastrtps_cpp.so
+[5.917s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.918s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_introspection_c.so
+[5.918s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_introspection_c.so" to ""
+[5.918s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_c.so
+[5.918s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_c.so" to ""
+[5.918s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_introspection_cpp.so
+[5.918s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_introspection_cpp.so" to ""
+[5.918s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_cpp.so
+[5.918s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_typesupport_cpp.so" to ""
+[5.974s] Listing '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types'...
+[5.974s] Compiling '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/__init__.py'...
+[5.974s] Listing '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/msg'...
+[5.974s] Compiling '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/msg/__init__.py'...
+[5.974s] Compiling '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/msg/_carla_waypoint.py'...
+[5.974s] Listing '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv'...
+[5.974s] Compiling '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/__init__.py'...
+[5.974s] Compiling '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/_get_actor_waypoint.py'...
+[5.974s] Compiling '/home/peash/sd_car/install/carla_waypoint_types/local/lib/python3.10/dist-packages/carla_waypoint_types/srv/_get_waypoint.py'...
+[5.981s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_generator_py.so
+[5.981s] -- Set runtime path of "/home/peash/sd_car/install/carla_waypoint_types/lib/libcarla_waypoint_types__rosidl_generator_py.so" to ""
+[5.981s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_generator_cExport.cmake
+[5.982s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_generator_cExport-noconfig.cmake
+[5.982s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_typesupport_fastrtps_cExport.cmake
+[5.982s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.982s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_generator_cppExport.cmake
+[5.983s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.983s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.983s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_introspection_cExport.cmake
+[5.983s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.983s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_cExport.cmake
+[5.984s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_cExport-noconfig.cmake
+[5.984s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_introspection_cppExport.cmake
+[5.985s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.986s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_cppExport.cmake
+[5.986s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/carla_waypoint_types__rosidl_typesupport_cppExport-noconfig.cmake
+[5.987s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_generator_pyExport.cmake
+[5.987s] -- Installing: /home/peash/sd_car/install/carla_waypoint_types/share/carla_waypoint_types/cmake/export_carla_waypoint_types__rosidl_generator_pyExport-noconfig.cmake
+[6.003s] Invoked command in '/home/peash/sd_car/build/carla_waypoint_types' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/carla_waypoint_types

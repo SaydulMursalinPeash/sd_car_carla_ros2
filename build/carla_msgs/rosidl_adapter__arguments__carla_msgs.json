@@ -1,0 +1,26 @@
+{
+  "package_name": "carla_msgs",
+  "non_idl_tuples": [
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaBoundingBox.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaEgoVehicleControl.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaEgoVehicleStatus.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaEgoVehicleInfoWheel.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaEgoVehicleInfo.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaCollisionEvent.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaLaneInvasionEvent.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaWorldInfo.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaActorInfo.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaActorList.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaControl.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaStatus.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaTrafficLightInfo.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaTrafficLightInfoList.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaTrafficLightStatus.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaTrafficLightStatusList.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaWalkerControl.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:msg/CarlaWeatherParameters.msg",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:srv/SpawnObject.srv",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:srv/DestroyObject.srv",
+    "/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs:srv/GetBlueprints.srv"
+  ]
+}

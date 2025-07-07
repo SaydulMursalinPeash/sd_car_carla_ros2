@@ -1,0 +1,34 @@
+running develop
+Removing /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt-carla-control.egg-link (link to src)
+running egg_info
+writing ../../../build/rqt_carla_control/rqt_carla_control.egg-info/PKG-INFO
+writing dependency_links to ../../../build/rqt_carla_control/rqt_carla_control.egg-info/dependency_links.txt
+writing requirements to ../../../build/rqt_carla_control/rqt_carla_control.egg-info/requires.txt
+writing top-level names to ../../../build/rqt_carla_control/rqt_carla_control.egg-info/top_level.txt
+reading manifest file '../../../build/rqt_carla_control/rqt_carla_control.egg-info/SOURCES.txt'
+writing manifest file '../../../build/rqt_carla_control/rqt_carla_control.egg-info/SOURCES.txt'
+running build
+running build_py
+running build_scripts
+running install
+running install_lib
+creating /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt_carla_control
+copying /home/peash/sd_car/build/rqt_carla_control/build/lib/rqt_carla_control/__init__.py -> /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt_carla_control
+copying /home/peash/sd_car/build/rqt_carla_control/build/lib/rqt_carla_control/rqt_carla_control.py -> /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt_carla_control
+byte-compiling /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt_carla_control/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt_carla_control/rqt_carla_control.py to rqt_carla_control.cpython-310.pyc
+running install_data
+copying resource/rqt_carla_control -> /home/peash/sd_car/install/rqt_carla_control/share/ament_index/resource_index/packages
+copying package.xml -> /home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control
+copying plugin.xml -> /home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control
+copying resource/CarlaControl.ui -> /home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/resource
+copying resource/pause.png -> /home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/resource
+copying resource/play.png -> /home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/resource
+copying resource/step_once.png -> /home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/resource
+copying scripts/rqt_carla_control -> /home/peash/sd_car/install/rqt_carla_control/lib/rqt_carla_control
+running install_egg_info
+Copying ../../../build/rqt_carla_control/rqt_carla_control.egg-info to /home/peash/sd_car/install/rqt_carla_control/lib/python3.10/site-packages/rqt_carla_control-0.0.0-py3.10.egg-info
+running install_scripts
+copying /home/peash/sd_car/build/rqt_carla_control/build/scripts-3.10/rqt_carla_control -> /home/peash/sd_car/install/rqt_carla_control/lib/rqt_carla_control
+changing mode of /home/peash/sd_car/install/rqt_carla_control/lib/rqt_carla_control/rqt_carla_control to 775
+writing list of installed files to '/home/peash/sd_car/build/rqt_carla_control/install.log'

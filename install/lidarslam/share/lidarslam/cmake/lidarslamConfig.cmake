@@ -1,0 +1,1 @@
+/home/peash/sd_car/build/lidarslam/ament_cmake_core/lidarslamConfig.cmake

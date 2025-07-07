@@ -1,0 +1,19 @@
+[1.586s] Invoking command in '/home/peash/sd_car/src/carla-ros-bridge/carla_common': PYTHONPATH=/home/peash/sd_car/build/carla_common/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/carla_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/carla_common build --build-base /home/peash/sd_car/build/carla_common/build install --record /home/peash/sd_car/build/carla_common/install.log --single-version-externally-managed install_data
+[1.856s] running egg_info
+[1.856s] writing ../../../build/carla_common/carla_common.egg-info/PKG-INFO
+[1.856s] writing dependency_links to ../../../build/carla_common/carla_common.egg-info/dependency_links.txt
+[1.856s] writing requirements to ../../../build/carla_common/carla_common.egg-info/requires.txt
+[1.856s] writing top-level names to ../../../build/carla_common/carla_common.egg-info/top_level.txt
+[1.858s] reading manifest file '../../../build/carla_common/carla_common.egg-info/SOURCES.txt'
+[1.862s] writing manifest file '../../../build/carla_common/carla_common.egg-info/SOURCES.txt'
+[1.862s] running build
+[1.864s] running build_py
+[1.865s] running install
+[1.865s] running install_lib
+[1.865s] running install_data
+[1.865s] running install_egg_info
+[1.867s] removing '/home/peash/sd_car/install/carla_common/lib/python3.10/site-packages/carla_common-0.0.0-py3.10.egg-info' (and everything under it)
+[1.867s] Copying ../../../build/carla_common/carla_common.egg-info to /home/peash/sd_car/install/carla_common/lib/python3.10/site-packages/carla_common-0.0.0-py3.10.egg-info
+[1.868s] running install_scripts
+[1.885s] writing list of installed files to '/home/peash/sd_car/build/carla_common/install.log'
+[1.951s] Invoked command in '/home/peash/sd_car/src/carla-ros-bridge/carla_common' returned '0': PYTHONPATH=/home/peash/sd_car/build/carla_common/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/carla_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/carla_common build --build-base /home/peash/sd_car/build/carla_common/build install --record /home/peash/sd_car/build/carla_common/install.log --single-version-externally-managed install_data

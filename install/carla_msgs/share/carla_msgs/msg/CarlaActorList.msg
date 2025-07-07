@@ -1,0 +1,1 @@
+/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs/msg/CarlaActorList.msg

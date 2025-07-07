@@ -1,0 +1,89 @@
+[0m** WARNING ** io features related to pcap will be disabled[0m
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:31:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_eigen/tf2_eigen/tf2_eigen.h:32:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead
+  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:32:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+  [01;35m[K^~~~~~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In constructor ‘[01m[Koctomap_server::OctomapServer::OctomapServer(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:311:39:[m[K [01;35m[Kwarning: [m[Kliteral operator suffixes not preceded by ‘[01m[K_[m[K’ are reserved for future standardization [[01;35m[K-Wliteral-suffix[m[K]
+   using std::chrono_literals::operator[01;35m[K""s[m[K;
+                                       [01;35m[K^~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In member function ‘[01m[Kvoid octomap_server::OctomapServer::filterGroundPlane(const PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&) const[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:1118:47:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid pcl::PassThrough<PointT>::setFilterLimitsNegative(bool) [with PointT = pcl::PointXYZ][m[K’ is deprecated: use inherited FilterIndices::setNegative() instead (It will be removed in PCL 1.13) [[01;35m[K-Wdeprecated-declarations[m[K]
+       second_pass.setFilterLimitsNegative(true[01;35m[K)[m[K;
+                                               [01;35m[K^[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/include/octomap_server/octomap_server.hpp:43:0[m[K,
+                 from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:29[m[K:
+[01m[K/usr/include/pcl-1.12/pcl/filters/passthrough.h:156:7:[m[K [01;36m[Knote: [m[Kdeclared here
+       [01;36m[KsetFilterLimitsNegative[m[K (const bool limit_negative)
+       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:31:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_eigen/tf2_eigen/tf2_eigen.h:32:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead
+  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:32:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+  [01;35m[K^~~~~~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In constructor ‘[01m[Koctomap_server::OctomapServer::OctomapServer(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:311:39:[m[K [01;35m[Kwarning: [m[Kliteral operator suffixes not preceded by ‘[01m[K_[m[K’ are reserved for future standardization [[01;35m[K-Wliteral-suffix[m[K]
+   using std::chrono_literals::operator[01;35m[K""s[m[K;
+                                       [01;35m[K^~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In member function ‘[01m[Kvoid octomap_server::OctomapServer::filterGroundPlane(const PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&) const[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:1118:47:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid pcl::PassThrough<PointT>::setFilterLimitsNegative(bool) [with PointT = pcl::PointXYZ][m[K’ is deprecated: use inherited FilterIndices::setNegative() instead (It will be removed in PCL 1.13) [[01;35m[K-Wdeprecated-declarations[m[K]
+       second_pass.setFilterLimitsNegative(true[01;35m[K)[m[K;
+                                               [01;35m[K^[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/include/octomap_server/octomap_server.hpp:43:0[m[K,
+                 from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:29[m[K:
+[01m[K/usr/include/pcl-1.12/pcl/filters/passthrough.h:156:7:[m[K [01;36m[Knote: [m[Kdeclared here
+       [01;36m[KsetFilterLimitsNegative[m[K (const bool limit_negative)
+       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:31:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_eigen/tf2_eigen/tf2_eigen.h:32:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead
+  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:32:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+  [01;35m[K^~~~~~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In constructor ‘[01m[Koctomap_server::OctomapServer::OctomapServer(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:311:39:[m[K [01;35m[Kwarning: [m[Kliteral operator suffixes not preceded by ‘[01m[K_[m[K’ are reserved for future standardization [[01;35m[K-Wliteral-suffix[m[K]
+   using std::chrono_literals::operator[01;35m[K""s[m[K;
+                                       [01;35m[K^~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In member function ‘[01m[Kvoid octomap_server::OctomapServer::filterGroundPlane(const PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&) const[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:1118:47:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid pcl::PassThrough<PointT>::setFilterLimitsNegative(bool) [with PointT = pcl::PointXYZ][m[K’ is deprecated: use inherited FilterIndices::setNegative() instead (It will be removed in PCL 1.13) [[01;35m[K-Wdeprecated-declarations[m[K]
+       second_pass.setFilterLimitsNegative(true[01;35m[K)[m[K;
+                                               [01;35m[K^[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/include/octomap_server/octomap_server.hpp:43:0[m[K,
+                 from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:29[m[K:
+[01m[K/usr/include/pcl-1.12/pcl/filters/passthrough.h:156:7:[m[K [01;36m[Knote: [m[Kdeclared here
+       [01;36m[KsetFilterLimitsNegative[m[K (const bool limit_negative)
+       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:31:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_eigen/tf2_eigen/tf2_eigen.h:32:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead
+  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:32:0[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+ #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+  [01;35m[K^~~~~~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In constructor ‘[01m[Koctomap_server::OctomapServer::OctomapServer(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:311:39:[m[K [01;35m[Kwarning: [m[Kliteral operator suffixes not preceded by ‘[01m[K_[m[K’ are reserved for future standardization [[01;35m[K-Wliteral-suffix[m[K]
+   using std::chrono_literals::operator[01;35m[K""s[m[K;
+                                       [01;35m[K^~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:[m[K In member function ‘[01m[Kvoid octomap_server::OctomapServer::filterGroundPlane(const PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&, octomap_server::OctomapServer::PCLPointCloud&) const[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:1118:47:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid pcl::PassThrough<PointT>::setFilterLimitsNegative(bool) [with PointT = pcl::PointXYZRGB][m[K’ is deprecated: use inherited FilterIndices::setNegative() instead (It will be removed in PCL 1.13) [[01;35m[K-Wdeprecated-declarations[m[K]
+       second_pass.setFilterLimitsNegative(true[01;35m[K)[m[K;
+                                               [01;35m[K^[m[K
+In file included from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/include/octomap_server/octomap_server.hpp:43:0[m[K,
+                 from [01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_server.cpp:29[m[K:
+[01m[K/usr/include/pcl-1.12/pcl/filters/passthrough.h:156:7:[m[K [01;36m[Knote: [m[Kdeclared here
+       [01;36m[KsetFilterLimitsNegative[m[K (const bool limit_negative)
+       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_saver.cpp:[m[K In constructor ‘[01m[Koctomap_server::OctomapSaver::OctomapSaver(const rclcpp::NodeOptions&)[m[K’:
+[01m[K/home/peash/sd_car/src/OctoMap-ROS2/octomap_server/src/octomap_saver.cpp:55:39:[m[K [01;35m[Kwarning: [m[Kliteral operator suffixes not preceded by ‘[01m[K_[m[K’ are reserved for future standardization [[01;35m[K-Wliteral-suffix[m[K]
+   using std::chrono_literals::operator[01;35m[K""s[m[K;
+                                       [01;35m[K^~~[m[K

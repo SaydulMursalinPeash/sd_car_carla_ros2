@@ -1,0 +1,137 @@
+[0.465s] Invoking command in '/home/peash/sd_car/build/lidarslam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/lidarslam_msgs -- -j16 -l16
+[1.244s] [  2%] Built target lidarslam_msgs__cpp
+[1.244s] [ 12%] Built target lidarslam_msgs__rosidl_generator_c
+[1.244s] [ 12%] Built target ament_cmake_python_symlink_lidarslam_msgs
+[1.244s] [ 23%] Built target lidarslam_msgs__rosidl_typesupport_introspection_c
+[1.244s] [ 33%] Built target lidarslam_msgs__rosidl_typesupport_introspection_cpp
+[1.244s] [ 43%] Built target lidarslam_msgs__rosidl_typesupport_cpp
+[1.244s] [ 53%] Built target lidarslam_msgs__rosidl_typesupport_c
+[1.244s] [ 64%] Built target lidarslam_msgs__rosidl_typesupport_fastrtps_cpp
+[1.244s] [ 74%] Built target lidarslam_msgs__rosidl_typesupport_fastrtps_c
+[1.244s] [ 74%] Built target lidarslam_msgs
+[1.244s] [ 76%] Built target lidarslam_msgs__py
+[1.244s] [ 84%] Built target lidarslam_msgs__rosidl_generator_py
+[1.244s] [ 89%] Built target lidarslam_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.244s] [ 94%] Built target lidarslam_msgs__rosidl_typesupport_c__pyext
+[1.244s] [100%] Built target lidarslam_msgs__rosidl_typesupport_introspection_c__pyext
+[1.244s] running egg_info
+[1.244s] writing lidarslam_msgs.egg-info/PKG-INFO
+[1.244s] writing dependency_links to lidarslam_msgs.egg-info/dependency_links.txt
+[1.245s] writing top-level names to lidarslam_msgs.egg-info/top_level.txt
+[1.245s] reading manifest file 'lidarslam_msgs.egg-info/SOURCES.txt'
+[1.245s] writing manifest file 'lidarslam_msgs.egg-info/SOURCES.txt'
+[1.245s] [100%] Built target ament_cmake_python_build_lidarslam_msgs_egg
+[1.259s] Invoked command in '/home/peash/sd_car/build/lidarslam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/lidarslam_msgs -- -j16 -l16
+[1.261s] Invoking command in '/home/peash/sd_car/build/lidarslam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/lidarslam_msgs
+[1.313s] -- Install configuration: "Release"
+[1.313s] -- Execute custom install script
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/ament_index/resource_index/rosidl_interfaces/lidarslam_msgs
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__functions.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__struct.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__type_support.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__functions.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__struct.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__type_support.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/map_array.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/sub_map.h
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/library_path.sh
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/library_path.dsv
+[1.313s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_fastrtps_c.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_fastrtps_c.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_introspection_c.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_introspection_c.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__builder.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__struct.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__traits.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__type_support.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__builder.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__struct.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__traits.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__type_support.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/map_array.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/sub_map.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_fastrtps_cpp.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_fastrtps_cpp.hpp
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.314s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_introspection_cpp.hpp
+[1.324s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_introspection_cpp.hpp
+[1.324s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/pythonpath.sh
+[1.324s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/pythonpath.dsv
+[1.324s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[1.325s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.325s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.325s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/__init__.py
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_c.c
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/liblidarslam_msgs__rosidl_generator_py.so
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.331s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/msg/__init__.py
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/msg/_map_array.py
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/msg/_map_array_s.c
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/msg/_sub_map.py
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/msg/_sub_map_s.c
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/msg/SubMap.idl
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/msg/MapArray.idl
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/msg/SubMap.msg
+[1.352s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/msg/MapArray.msg
+[1.354s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/ament_index/resource_index/package_run_dependencies/lidarslam_msgs
+[1.354s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/ament_index/resource_index/parent_prefix_path/lidarslam_msgs
+[1.355s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/ament_prefix_path.sh
+[1.355s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/ament_prefix_path.dsv
+[1.355s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/path.sh
+[1.355s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/environment/path.dsv
+[1.355s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.bash
+[1.360s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.sh
+[1.360s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.zsh
+[1.362s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.dsv
+[1.362s] -- Symlinking: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/package.dsv
+[1.384s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/ament_index/resource_index/packages/lidarslam_msgs
+[1.384s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/rosidl_cmake-extras.cmake
+[1.384s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.384s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.384s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.392s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.392s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.392s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.392s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgsConfig.cmake
+[1.396s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgsConfig-version.cmake
+[1.396s] -- Up-to-date symlink: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/package.xml
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_generator_c.so
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_fastrtps_c.so
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_introspection_c.so
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_c.so
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_introspection_cpp.so
+[1.396s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_cpp.so
+[1.423s] Listing '/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs'...
+[1.424s] Listing '/home/peash/sd_car/install/lidarslam_msgs/local/lib/python3.10/dist-packages/lidarslam_msgs/msg'...
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_generator_py.so
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_cExport.cmake
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_cExport-release.cmake
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[1.424s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cExport.cmake
+[1.425s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cExport-release.cmake
+[1.425s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_cppExport.cmake
+[1.425s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.425s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[1.429s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.429s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[1.429s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cppExport.cmake
+[1.429s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cppExport-release.cmake
+[1.429s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_pyExport.cmake
+[1.429s] -- Up-to-date: /home/peash/sd_car/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_pyExport-release.cmake
+[1.464s] Invoked command in '/home/peash/sd_car/build/lidarslam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/lidarslam_msgs

@@ -1,0 +1,19 @@
+[1.909s] Invoking command in '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility': PYTHONPATH=/home/peash/sd_car/build/ros_compatibility/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros_compatibility build --build-base /home/peash/sd_car/build/ros_compatibility/build install --record /home/peash/sd_car/build/ros_compatibility/install.log --single-version-externally-managed install_data
+[2.178s] running egg_info
+[2.179s] writing ../../../build/ros_compatibility/ros_compatibility.egg-info/PKG-INFO
+[2.179s] writing dependency_links to ../../../build/ros_compatibility/ros_compatibility.egg-info/dependency_links.txt
+[2.179s] writing requirements to ../../../build/ros_compatibility/ros_compatibility.egg-info/requires.txt
+[2.180s] writing top-level names to ../../../build/ros_compatibility/ros_compatibility.egg-info/top_level.txt
+[2.181s] reading manifest file '../../../build/ros_compatibility/ros_compatibility.egg-info/SOURCES.txt'
+[2.182s] writing manifest file '../../../build/ros_compatibility/ros_compatibility.egg-info/SOURCES.txt'
+[2.183s] running build
+[2.183s] running build_py
+[2.183s] running install
+[2.183s] running install_lib
+[2.184s] running install_data
+[2.186s] running install_egg_info
+[2.187s] removing '/home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility-0.0.0-py3.10.egg-info' (and everything under it)
+[2.188s] Copying ../../../build/ros_compatibility/ros_compatibility.egg-info to /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility-0.0.0-py3.10.egg-info
+[2.196s] running install_scripts
+[2.225s] writing list of installed files to '/home/peash/sd_car/build/ros_compatibility/install.log'
+[2.269s] Invoked command in '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility' returned '0': PYTHONPATH=/home/peash/sd_car/build/ros_compatibility/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros_compatibility build --build-base /home/peash/sd_car/build/ros_compatibility/build install --record /home/peash/sd_car/build/ros_compatibility/install.log --single-version-externally-managed install_data

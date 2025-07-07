@@ -1,0 +1,1 @@
+/home/peash/sd_car/build/rviz_carla_plugin/ament_cmake_core/rviz_carla_pluginConfig.cmake

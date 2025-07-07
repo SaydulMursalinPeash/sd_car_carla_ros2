@@ -1,0 +1,1 @@
+/home/peash/sd_car/build/carla_msgs/rosidl_generator_c/carla_msgs/srv/detail/spawn_object__struct.h
