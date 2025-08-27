@@ -1,9 +1,0 @@
-{
-  "package_name": "octomap_msgs",
-  "non_idl_tuples": [
-    "/home/peash/sd_car/src/OctoMap-ROS2/octomap_msgs:msg/Octomap.msg",
-    "/home/peash/sd_car/src/OctoMap-ROS2/octomap_msgs:msg/OctomapWithPose.msg",
-    "/home/peash/sd_car/src/OctoMap-ROS2/octomap_msgs:srv/BoundingBoxQuery.srv",
-    "/home/peash/sd_car/src/OctoMap-ROS2/octomap_msgs:srv/GetOctomap.srv"
-  ]
-}

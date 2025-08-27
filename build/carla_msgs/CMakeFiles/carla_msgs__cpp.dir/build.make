@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs
+CMAKE_SOURCE_DIR = /home/peash/sd_car/src/carla-ros-bridge/carla_msgs
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/peash/sd_car/build/carla_msgs
@@ -251,6 +251,8 @@ rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/shar
 rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/Point32.idl
 rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/PointStamped.idl
 rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/Polygon.idl
+rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstance.idl
+rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstanceStamped.idl
 rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/PolygonStamped.idl
 rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/Pose.idl
 rosidl_generator_cpp/carla_msgs/msg/carla_bounding_box.hpp: /opt/ros/humble/share/geometry_msgs/msg/Pose2D.idl
@@ -709,6 +711,6 @@ CMakeFiles/carla_msgs__cpp.dir/clean:
 .PHONY : CMakeFiles/carla_msgs__cpp.dir/clean
 
 CMakeFiles/carla_msgs__cpp.dir/depend:
-	cd /home/peash/sd_car/build/carla_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs/CMakeFiles/carla_msgs__cpp.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/peash/sd_car/build/carla_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/peash/sd_car/src/carla-ros-bridge/carla_msgs /home/peash/sd_car/src/carla-ros-bridge/carla_msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs/CMakeFiles/carla_msgs__cpp.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/carla_msgs__cpp.dir/depend
 

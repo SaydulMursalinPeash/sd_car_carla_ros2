@@ -57,7 +57,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs
+CMAKE_SOURCE_DIR = /home/peash/sd_car/src/carla-ros-bridge/carla_msgs
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/peash/sd_car/build/carla_msgs

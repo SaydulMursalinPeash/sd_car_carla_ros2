@@ -1,1 +1,0 @@
-/home/peash/sd_car/build/sdv_slam/ament_cmake_environment_hooks/local_setup.bash

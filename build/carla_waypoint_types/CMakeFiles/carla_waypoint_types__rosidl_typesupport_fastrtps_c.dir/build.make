@@ -102,6 +102,8 @@ rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__ro
 rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Point32.idl
 rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PointStamped.idl
 rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Polygon.idl
+rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstance.idl
+rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstanceStamped.idl
 rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PolygonStamped.idl
 rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Pose.idl
 rosidl_typesupport_fastrtps_c/carla_waypoint_types/msg/detail/carla_waypoint__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Pose2D.idl

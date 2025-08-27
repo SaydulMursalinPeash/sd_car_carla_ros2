@@ -1,0 +1,1 @@
+[0mCMake Error: The source "/home/peash/sd_car/src/carla_ros/carla_ros_scenario_runner_types/CMakeLists.txt" does not match the source "/home/peash/sd_car/src/carla-ros-bridge/carla_ros_scenario_runner_types/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.[0m

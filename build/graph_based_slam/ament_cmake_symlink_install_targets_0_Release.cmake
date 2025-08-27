@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/peash/sd_car/build/graph_based_slam/libgraph_based_slam_component.so" "TARGETS" "graph_based_slam_component" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

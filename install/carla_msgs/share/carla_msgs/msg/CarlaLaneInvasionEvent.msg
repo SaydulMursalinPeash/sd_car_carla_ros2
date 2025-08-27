@@ -1,1 +1,1 @@
-/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs/msg/CarlaLaneInvasionEvent.msg
+/home/peash/sd_car/src/carla-ros-bridge/carla_msgs/msg/CarlaLaneInvasionEvent.msg

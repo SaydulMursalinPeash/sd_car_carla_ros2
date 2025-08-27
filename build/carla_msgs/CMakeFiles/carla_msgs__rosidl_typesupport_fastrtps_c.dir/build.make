@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs
+CMAKE_SOURCE_DIR = /home/peash/sd_car/src/carla-ros-bridge/carla_msgs
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/peash/sd_car/build/carla_msgs
@@ -140,6 +140,8 @@ rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_t
 rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Point32.idl
 rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PointStamped.idl
 rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Polygon.idl
+rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstance.idl
+rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstanceStamped.idl
 rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/PolygonStamped.idl
 rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Pose.idl
 rosidl_typesupport_fastrtps_c/carla_msgs/msg/detail/carla_bounding_box__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/geometry_msgs/msg/Pose2D.idl
@@ -703,6 +705,6 @@ CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupp
 CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/carla_msgs/srv/detail/get_blueprints__type_support_c.cpp
 CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/carla_msgs/srv/detail/spawn_object__rosidl_typesupport_fastrtps_c.h
 CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/carla_msgs/srv/detail/spawn_object__type_support_c.cpp
-	cd /home/peash/sd_car/build/carla_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs /home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs/CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/peash/sd_car/build/carla_msgs && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/peash/sd_car/src/carla-ros-bridge/carla_msgs /home/peash/sd_car/src/carla-ros-bridge/carla_msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs /home/peash/sd_car/build/carla_msgs/CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/carla_msgs__rosidl_typesupport_fastrtps_c.dir/depend
 

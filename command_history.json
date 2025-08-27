@@ -1,0 +1,37 @@
+[
+  {
+    "command": "colcon build",
+    "working_dir": "/home/peash/sd_car",
+    "command_id": "1755628397.2229164"
+  },
+  {
+    "command": "./CarlaUE4.sh",
+    "working_dir": "/home/peash/carla_sim/",
+    "command_id": "1755628490.9326925"
+  },
+  {
+    "command": "rqt",
+    "working_dir": "/home/peash/sd_car",
+    "command_id": "1755628674.4548028"
+  },
+  {
+    "command": "ros2 topic list",
+    "working_dir": "/home/peash/sd_car",
+    "command_id": "1755628716.1535764"
+  },
+  {
+    "command": "rviz2",
+    "working_dir": "/home/peash/sd_car",
+    "command_id": "1755628824.2725856"
+  },
+  {
+    "command": "rviz2",
+    "working_dir": "/home/peash/sd_car",
+    "command_id": "1755628987.1369917"
+  },
+  {
+    "command": "ros2 run robot_state_publisher robot_state_publisher",
+    "working_dir": "/home/peash/sd_car",
+    "command_id": "1755629039.7439363"
+  }
+]

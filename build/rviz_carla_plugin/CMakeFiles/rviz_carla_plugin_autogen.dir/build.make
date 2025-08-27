@@ -68,7 +68,7 @@ include CMakeFiles/rviz_carla_plugin_autogen.dir/progress.make
 
 CMakeFiles/rviz_carla_plugin_autogen:
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/peash/sd_car/build/rviz_carla_plugin/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target rviz_carla_plugin"
-	/usr/bin/cmake -E cmake_autogen /home/peash/sd_car/build/rviz_carla_plugin/CMakeFiles/rviz_carla_plugin_autogen.dir/AutogenInfo.json Release
+	/usr/bin/cmake -E cmake_autogen /home/peash/sd_car/build/rviz_carla_plugin/CMakeFiles/rviz_carla_plugin_autogen.dir/AutogenInfo.json ""
 
 rviz_carla_plugin_autogen: CMakeFiles/rviz_carla_plugin_autogen
 rviz_carla_plugin_autogen: CMakeFiles/rviz_carla_plugin_autogen.dir/build.make

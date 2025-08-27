@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROS2 GUI Manager</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .tabs {
+            display: flex;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px 15px 0 0;
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+        }
+
+        .tab {
+            flex: 1;
+            padding: 15px 20px;
+            background: transparent;
+            border: none;
+            color: white;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .tab:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .tab.active {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #4CAF50;
+        }
+
+        .content {
+            background: white;
+            border-radius: 0 0 15px 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            min-height: 600px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .section {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4CAF50;
+        }
+
+        .section h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #555;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: #4CAF50;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #4CAF50, #45a049);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(45deg, #6c757d, #5a6268);
+        }
+
+        .btn-danger {
+            background: linear-gradient(45deg, #dc3545, #c82333);
+        }
+
+        .btn-info {
+            background: linear-gradient(45deg, #17a2b8, #138496);
+        }
+
+        .output {
+            background: #1e1e1e;
+            color: #00ff00;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            min-height: 200px;
+            overflow-y: auto;
+            margin-top: 15px;
+            white-space: pre-wrap;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .status-running {
+            background: #4CAF50;
+            animation: pulse 2s infinite;
+        }
+
+        .status-stopped {
+            background: #f44336;
+        }
+
+        .status-unknown {
+            background: #ff9800;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        .node-list, .topic-list, .service-list {
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        .node-item, .topic-item, .service-item {
+            padding: 8px;
+            border-bottom: 1px solid #f0f0f0;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .node-item:hover, .topic-item:hover, .service-item:hover {
+            background: #f8f9fa;
+        }
+
+        .parameter-editor {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .workspace-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background: #e0e0e0;
+            border-radius: 3px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4CAF50, #45a049);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        .floating-action {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #4CAF50, #45a049);
+            color: white;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(76, 175, 80, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .floating-action:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(76, 175, 80, 0.4);
+        }
+
+        .quick-actions-menu {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            display: none;
+            z-index: 1000;
+        }
+
+        .quick-actions-menu.show {
+            display: block;
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .alert {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .alert-danger {
+            background: #f8d7da;
+            border-color: #f5c6cb;
+            color: #721c24;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            border-color: #c3e6cb;
+            color: #155724;
+        }
+
+        .performance-chart {
+            height: 100px;
+            background: linear-gradient(45deg, #4CAF50, #45a049);
+            border-radius: 5px;
+            margin: 10px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .performance-bar {
+            position: absolute;
+            bottom: 0;
+            width: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            margin: 0 2px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { height: 20%; }
+            50% { height: 80%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 ROS2 GUI Manager</h1>
+            <p>Comprehensive ROS2 Management Interface</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('nodes')">Nodes</button>
+            <button class="tab" onclick="showTab('topics')">Topics</button>
+            <button class="tab" onclick="showTab('services')">Services</button>
+            <button class="tab" onclick="showTab('packages')">Packages</button>
+            <button class="tab" onclick="showTab('workspace')">Workspace</button>
+            <button class="tab" onclick="showTab('monitoring')">Monitoring</button>
+        </div>
+
+        <div class="content">
+            <!-- Nodes Tab -->
+            <div id="nodes" class="tab-content active">
+                <div class="grid">
+                    <div class="section">
+                        <h3>🔧 Node Management</h3>
+                        <button class="btn" onclick="listNodes()">List All Nodes</button>
+                        <button class="btn btn-info" onclick="getNodeInfo()">Get Node Info</button>
+                        <button class="btn btn-danger" onclick="killNode()">Kill Node</button>
+                        <div class="form-group">
+                            <label>Node Name:</label>
+                            <input type="text" id="nodeName" placeholder="Enter node name">
+                        </div>
+                        <div class="node-list" id="nodeList"></div>
+                    </div>
+
+                    <div class="section">
+                        <h3>🚀 Launch Files</h3>
+                        <div class="form-group">
+                            <label>Package Name:</label>
+                            <input type="text" id="launchPackage" placeholder="e.g., turtlebot3_bringup">
+                        </div>
+                        <div class="form-group">
+                            <label>Launch File:</label>
+                            <input type="text" id="launchFile" placeholder="e.g., robot.launch.py">
+                        </div>
+                        <div class="form-group">
+                            <label>Arguments:</label>
+                            <input type="text" id="launchArgs" placeholder="param1:=value1 param2:=value2">
+                        </div>
+                        <button class="btn" onclick="launchFile()">Launch</button>
+                        <button class="btn btn-secondary" onclick="listLaunchFiles()">List Launch Files</button>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>📊 Parameters</h3>
+                    <div class="parameter-editor">
+                        <input type="text" id="paramNode" placeholder="Node name">
+                        <input type="text" id="paramName" placeholder="Parameter name">
+                        <button class="btn" onclick="getParameter()">Get</button>
+                    </div>
+                    <div class="parameter-editor">
+                        <input type="text" id="paramValue" placeholder="Parameter value">
+                        <button class="btn" onclick="setParameter()">Set Parameter</button>
+                        <button class="btn btn-secondary" onclick="listParameters()">List All</button>
+                    </div>
+                </div>
+
+                <div class="output" id="nodeOutput">Ready to manage ROS2 nodes...</div>
+            </div>
+
+            <!-- Topics Tab -->
+            <div id="topics" class="tab-content">
+                <div class="grid">
+                    <div class="section">
+                        <h3>📡 Topic Operations</h3>
+                        <button class="btn" onclick="listTopics()">List All Topics</button>
+                        <button class="btn btn-info" onclick="getTopicInfo()">Topic Info</button>
+                        <button class="btn btn-secondary" onclick="echoTopic()">Echo Topic</button>
+                        <div class="form-group">
+                            <label>Topic Name:</label>
+                            <input type="text" id="topicName" placeholder="/turtle1/cmd_vel">
+                        </div>
+                        <div class="topic-list" id="topicList"></div>
+                    </div>
+
+                    <div class="section">
+                        <h3>📤 Publish Message</h3>
+                        <div class="form-group">
+                            <label>Topic:</label>
+                            <input type="text" id="pubTopic" placeholder="/turtle1/cmd_vel">
+                        </div>
+                        <div class="form-group">
+                            <label>Message Type:</label>
+                            <select id="msgType">
+                                <option value="geometry_msgs/msg/Twist">Twist</option>
+                                <option value="std_msgs/msg/String">String</option>
+                                <option value="std_msgs/msg/Int32">Int32</option>
+                                <option value="std_msgs/msg/Float64">Float64</option>
+                                <option value="sensor_msgs/msg/Joy">Joy</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message Data (JSON):</label>
+                            <textarea id="msgData" rows="4" placeholder='{"linear":{"x":1.0,"y":0.0,"z":0.0},"angular":{"x":0.0,"y":0.0,"z":0.5}}'></textarea>
+                        </div>
+                        <button class="btn" onclick="publishMessage()">Publish Once</button>
+                        <button class="btn btn-info" onclick="publishContinuous()">Publish Continuous</button>
+                        <button class="btn btn-danger" onclick="stopPublishing()">Stop Publishing</button>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>🎛️ Topic Control Panel</h3>
+                    <div class="grid">
+                        <div class="card">
+                            <h4>Turtle Control</h4>
+                            <button class="btn" onclick="turtleForward()">Forward</button>
+                            <button class="btn" onclick="turtleLeft()">Left</button>
+                            <button class="btn" onclick="turtleRight()">Right</button>
+                            <button class="btn" onclick="turtleStop()">Stop</button>
+                        </div>
+                        <div class="card">
+                            <h4>Custom Commands</h4>
+                            <button class="btn btn-secondary" onclick="emergencyStop()">Emergency Stop</button>
+                            <button class="btn btn-info" onclick="resetPose()">Reset Pose</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="output" id="topicOutput">Ready to manage ROS2 topics...</div>
+            </div>
+
+            <!-- Services Tab -->
+            <div id="services" class="tab-content">
+                <div class="grid">
+                    <div class="section">
+                        <h3>⚙️ Service Management</h3>
+                        <button class="btn" onclick="listServices()">List All Services</button>
+                        <button class="btn btn-info" onclick="getServiceInfo()">Service Info</button>
+                        <button class="btn btn-secondary" onclick="callService()">Call Service</button>
+                        <div class="form-group">
+                            <label>Service Name:</label>
+                            <input type="text" id="serviceName" placeholder="/turtle1/set_pen">
+                        </div>
+                        <div class="service-list" id="serviceList"></div>
+                    </div>
+
+                    <div class="section">
+                        <h3>📞 Service Call</h3>
+                        <div class="form-group">
+                            <label>Service Type:</label>
+                            <select id="serviceType">
+                                <option value="turtlesim/srv/SetPen">SetPen</option>
+                                <option value="std_srvs/srv/Empty">Empty</option>
+                                <option value="std_srvs/srv/Trigger">Trigger</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Request Data (JSON):</label>
+                            <textarea id="serviceData" rows="3" placeholder='{"r":255,"g":0,"b":0,"width":3,"off":0}'></textarea>
+                        </div>
+                        <button class="btn" onclick="executeServiceCall()">Execute Call</button>
+                    </div>
+                </div>
+
+                <div class="output" id="serviceOutput">Ready to manage ROS2 services...</div>
+            </div>
+
+            <!-- Packages Tab -->
+            <div id="packages" class="tab-content">
+                <div class="grid">
+                    <div class="section">
+                        <h3>📦 Package Management</h3>
+                        <button class="btn" onclick="listPackages()">List All Packages</button>
+                        <button class="btn btn-info" onclick="getPackageInfo()">Package Info</button>
+                        <button class="btn btn-secondary" onclick="findPackage()">Find Package</button>
+                        <div class="form-group">
+                            <label>Package Name:</label>
+                            <input type="text" id="packageName" placeholder="turtlesim">
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h3>🏗️ Build System</h3>
+                        <div class="form-group">
+                            <label>Workspace Path:</label>
+                            <input type="text" id="workspacePath" placeholder="/home/user/ros2_ws">
+                        </div>
+                        <button class="btn" onclick="buildWorkspace()">Build Workspace</button>
+                        <button class="btn btn-secondary" onclick="cleanBuild()">Clean Build</button>
+                        <button class="btn btn-info" onclick="testPackages()">Run Tests</button>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="buildProgress"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>🔧 Development Tools</h3>
+                    <div class="form-group">
+                        <label>New Package Name:</label>
+                        <input type="text" id="newPackageName" placeholder="my_robot_package">
+                    </div>
+                    <div class="form-group">
+                        <label>Dependencies:</label>
+                        <input type="text" id="packageDeps" placeholder="rclcpp std_msgs geometry_msgs">
+                    </div>
+                    <button class="btn" onclick="createPackage()">Create Package</button>
+                    <button class="btn btn-secondary" onclick="generateInterface()">Generate Interface</button>
+                </div>
+
+                <div class="output" id="packageOutput">Ready to manage ROS2 packages...</div>
+            </div>
+
+            <!-- Workspace Tab -->
+            <div id="workspace" class="tab-content">
+                <div class="section">
+                    <h3>🏠 Workspace Management</h3>
+                    <div class="workspace-item">
+                        <span><strong>Current Workspace:</strong> /home/user/ros2_ws</span>
+                        <span class="status-indicator status-running"></span>
+                    </div>
+                    <button class="btn" onclick="sourceWorkspace()">Source Workspace</button>
+                    <button class="btn btn-secondary" onclick="createWorkspace()">Create New Workspace</button>
+                    <button class="btn btn-info" onclick="switchWorkspace()">Switch Workspace</button>
+                </div>
+
+                <div class="grid">
+                    <div class="section">
+                        <h3>🌍 Environment</h3>
+                        <button class="btn" onclick="showEnvironment()">Show ROS Environment</button>
+                        <button class="btn btn-secondary" onclick="checkDependencies()">Check Dependencies</button>
+                        <div class="form-group">
+                            <label>ROS Domain ID:</label>
+                            <input type="number" id="domainId" value="0" min="0" max="255">
+                            <button class="btn" onclick="setDomainId()">Set Domain</button>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h3>🔄 Version Control</h3>
+                        <button class="btn" onclick="gitStatus()">Git Status</button>
+                        <button class="btn btn-secondary" onclick="gitPull()">Pull Changes</button>
+                        <button class="btn btn-info" onclick="gitCommit()">Commit Changes</button>
+                        <div class="form-group">
+                            <label>Commit Message:</label>
+                            <input type="text" id="commitMsg" placeholder="Update robot configuration">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="output" id="workspaceOutput">Ready to manage workspace...</div>
+            </div>
+
+            <!-- Monitoring Tab -->
+            <div id="monitoring" class="tab-content">
+                <div class="grid">
+                    <div class="card">
+                        <h3>🖥️ System Status</h3>
+                        <p><span class="status-indicator status-running"></span>ROS2 Daemon: Running</p>
+                        <p><span class="status-indicator status-running"></span>Network: Connected</p>
+                        <p><span class="status-indicator status-unknown"></span>Robot: Unknown</p>
+                        <button class="btn" onclick="refreshStatus()">Refresh Status</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>📈 Performance</h3>
+                        <div class="performance-chart">
+                            <div class="performance-bar" style="left: 10px; animation-delay: 0s;"></div>
+                            <div class="performance-bar" style="left: 30px; animation-delay: 0.2s;"></div>
+                            <div class="performance-bar" style="left: 50px; animation-delay: 0.4s;"></div>
+                            <div class="performance-bar" style="left: 70px; animation-delay: 0.6s;"></div>
+                            <div class="performance-bar" style="left: 90px; animation-delay: 0.8s;"></div>
+                        </div>
+                        <p>CPU Usage: <span id="cpuUsage">23%</span></p>
+                        <p>Memory: <span id="memUsage">2.1GB / 8GB</span></p>
+                        <p>Network: <span id="netUsage">145 KB/s</span></p>
+                        <button class="btn btn-info" onclick="showPerformance()">Detailed View</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>🔍 Diagnostics</h3>
+                        <button class="btn" onclick="runDiagnostics()">Run Full Diagnostics</button>
+                        <button class="btn btn-secondary" onclick="checkTopicHz()">Check Topic Rates</button>
+                        <button class="btn btn-info" onclick="networkScan()">Network Scan</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>📝 Logs</h3>
+                        <button class="btn" onclick="showLogs()">Show Recent Logs</button>
+                        <button class="btn btn-secondary" onclick="clearLogs()">Clear Logs</button>
+                        <button class="btn btn-info" onclick="exportLogs()">Export Logs</button>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>🔔 Alerts & Notifications</h3>
+                    <div id="alertsList">
+                        <div class="alert alert-success">✅ System initialized successfully</div>
+                        <div class="alert">⚠️ High CPU usage detected on node /robot_state_publisher</div>
+                    </div>
+                </div>
+
+                <div class="output" id="monitoringOutput">Monitoring system ready...</div>
+            </div>
+        </div>
+    </div>
+
+    <button class="floating-action" onclick="quickActions()" title="Quick Actions">⚡</button>
+    
+    <div class="quick-actions-menu" id="quickActionsMenu">
+        <h4>Quick Actions</h4>
+        <button class="btn" onclick="quickLaunch()">Quick Launch</button>
+        <button class="btn btn-info" onclick="emergencyStop()">Emergency Stop</button>
+        <button class="btn btn-secondary" onclick="refreshAll()">Refresh All</button>
+    </div>
+
+    <script>
+        let activeTab = 'nodes';
+        let publishingInterval = null;
+        let monitoringInterval = null;
+
+        function showTab(tabName) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all tabs
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+            
+            activeTab = tabName;
+        }
+
+        function appendOutput(tabName, message) {
+            const output = document.getElementById(tabName + 'Output');
+            const timestamp = new Date().toLocaleTimeString();
+            output.textContent += `[${timestamp}] ${message}\n`;
+            output.scrollTop = output.scrollHeight;
+        }
+
+        function simulateCommand(command, tabName) {
+            appendOutput(tabName, `Executing: ${command}`);
+            setTimeout(() => {
+                appendOutput(tabName, `Command completed successfully`);
+            }, 1000);
+        }
+
+        // Node Management Functions
+        function listNodes() {
+            simulateCommand('ros2 node list', 'node');
+            setTimeout(() => {
+                const nodeList = document.getElementById('nodeList');
+                nodeList.innerHTML = `
+                    <div class="node-item" onclick="selectNode('/turtlesim')">/turtlesim</div>
+                    <div class="node-item" onclick="selectNode('/teleop_turtle')">/teleop_turtle</div>
+                    <div class="node-item" onclick="selectNode('/robot_state_publisher')">/robot_state_publisher</div>
+                    <div class="node-item" onclick="selectNode('/joint_state_publisher')">/joint_state_publisher</div>
+                `;
+            }, 1500);
+        }
+
+        function selectNode(nodeName) {
+            document.getElementById('nodeName').value = nodeName;
+        }
+
+        function getNodeInfo() {
+            const nodeName = document.getElementById('nodeName').value;
+            if (!nodeName) {
+                appendOutput('node', 'Please enter a node name');
+                return;
+            }
+            simulateCommand(`ros2 node info ${nodeName}`, 'node');
+            setTimeout(() => {
+                appendOutput('node', `Node: ${nodeName}`);
+                appendOutput('node', 'Publishers:');
+                appendOutput('node', '  /turtle1/cmd_vel [geometry_msgs/msg/Twist]');
+                appendOutput('node', 'Subscribers:');
+                appendOutput('node', '  /parameter_events [rcl_interfaces/msg/ParameterEvent]');
+                appendOutput('node', 'Services:');
+                appendOutput('node', '  /turtle1/set_pen [turtlesim/srv/SetPen]');
+            }, 1500);
+        }
+
+        function killNode() {
+            const nodeName = document.getElementById('nodeName').value;
+            if (!nodeName) {
+                appendOutput('node', 'Please enter a node name');
+                return;
+            }
+            simulateCommand(`pkill -f ${nodeName}`, 'node');
+            setTimeout(() => {
+                appendOutput('node', `Node ${nodeName} terminated`);
+            }, 1500);
+        }
+
+        function launchFile() {
+            const pkg = document.getElementById('launchPackage').value;
+            const file = document.getElementById('launchFile').value;
+            const args = document.getElementById('launchArgs').value;
+            
+            if (!pkg || !file) {
+                appendOutput('node', 'Please enter package name and launch file');
+                return;
+            }
+            
+            const command = `ros2 launch ${pkg} ${file} ${args}`;
+            simulateCommand(command, 'node');
+            setTimeout(() => {
+                appendOutput('node', `Launch file ${file} started successfully`);
+                appendOutput('node', 'Active nodes:');
+                appendOutput('node', '  - /robot_state_publisher');
+                appendOutput('node', '  - /joint_state_publisher');
+            }, 2000);
+        }
+
+        function listLaunchFiles() {
+            const pkg = document.getElementById('launchPackage').value;
+            if (!pkg) {
+                appendOutput('node', 'Please enter a package name');
+                return;
+            }
+            simulateCommand(`find $(ros2 pkg prefix ${pkg}) -name "*.launch.py"`, 'node');
+            setTimeout(() => {
+                appendOutput('node', 'Available launch files:');
+                appendOutput('node', '  - robot.launch.py');
+                appendOutput('node', '  - gazebo.launch.py');
+                appendOutput('node', '  - rviz.launch.py');
+            }, 1500);
+        }
+
+        function getParameter() {
+            const node = document.getElementById('paramNode').value;
+            const param = document.getElementById('paramName').value;
+            if (!node || !param) {
+                appendOutput('node', 'Please enter node and parameter names');
+                return;
+            }
+            simulateCommand(`ros2 param get ${node} ${param}`, 'node');
+            setTimeout(() => {
+                appendOutput('node', `Parameter ${param} = "default_value"`);
+            }, 1000);
+        }
+
+        function setParameter() {
+            const node = document.getElementById('paramNode').value;
+            const param = document.getElementById('paramName').value;
+            const value = document.getElementById('paramValue').value;
+            if (!node || !param || !value) {
+                appendOutput('node', 'Please enter node, parameter names and value');
+                return;
+            }
+            simulateCommand(`ros2 param set ${node} ${param} ${value}`, 'node');
+            setTimeout(() => {
+                appendOutput('node', `Parameter ${param} set to ${value}`);
+            }, 1000);
+        }
+
+        function listParameters() {
+            const node = document.getElementById('paramNode').value;
+            if (!node) {
+                appendOutput('node', 'Please enter a node name');
+                return;
+            }
+            simulateCommand(`ros2 param list ${node}`, 'node');
+            setTimeout(() => {
+                appendOutput('node', 'Available parameters:');
+                appendOutput('node', '  - use_sim_time');
+                appendOutput('node', '  - background_b');
+                appendOutput('node', '  - background_g');
+                appendOutput('node', '  - background_r');
+            }, 1500);
+        }
+
+        // Topic Management Functions
+        function listTopics() {
+            simulateCommand('ros2 topic list', 'topic');
+            setTimeout(() => {
+                const topicList = document.getElementById('topicList');
+                topicList.innerHTML = `
+                    <div class="topic-item" onclick="selectTopic('/turtle1/cmd_vel')">/turtle1/cmd_vel</div>
+                    <div class="topic-item" onclick="selectTopic('/turtle1/pose')">/turtle1/pose</div>
+                    <div class="topic-item" onclick="selectTopic('/parameter_events')">/parameter_events</div>
+                    <div class="topic-item" onclick="selectTopic('/rosout')">/rosout</div>
+                `;
+            }, 1500);
+        }
+
+        function selectTopic(topicName) {
+            document.getElementById('topicName').value = topicName;
+            document.getElementById('pubTopic').value = topicName;
+        }
+
+        function getTopicInfo() {
+            const topicName = document.getElementById('topicName').value;
+            if (!topicName) {
+                appendOutput('topic', 'Please enter a topic name');
+                return;
+            }
+            simulateCommand(`ros2 topic info ${topicName}`, 'topic');
+            setTimeout(() => {
+                appendOutput('topic', `Topic: ${topicName}`);
+                appendOutput('topic', 'Type: geometry_msgs/msg/Twist');
+                appendOutput('topic', 'Publisher count: 1');
+                appendOutput('topic', 'Subscription count: 1');
+            }, 1500);
+        }
+
+        function echoTopic() {
+            const topicName = document.getElementById('topicName').value;
+            if (!topicName) {
+                appendOutput('topic', 'Please enter a topic name');
+                return;
+            }
+            simulateCommand(`ros2 topic echo ${topicName}`, 'topic');
+            setTimeout(() => {
+                appendOutput('topic', `Listening to ${topicName}...`);
+                setInterval(() => {
+                    if (activeTab === 'topics') {
+                        appendOutput('topic', 'linear: {x: 0.0, y: 0.0, z: 0.0}');
+                        appendOutput('topic', 'angular: {x: 0.0, y: 0.0, z: 0.0}');
+                    }
+                }, 3000);
+            }, 1000);
+        }
+
+        function publishMessage() {
+            const topic = document.getElementById('pubTopic').value;
+            const msgType = document.getElementById('msgType').value;
+            const data = document.getElementById('msgData').value;
+            
+            if (!topic || !data) {
+                appendOutput('topic', 'Please enter topic name and message data');
+                return;
+            }
+            
+            simulateCommand(`ros2 topic pub --once ${topic} ${msgType} '${data}'`, 'topic');
+            setTimeout(() => {
+                appendOutput('topic', `Message published to ${topic}`);
+            }, 1000);
+        }
+
+        function publishContinuous() {
+            const topic = document.getElementById('pubTopic').value;
+            const msgType = document.getElementById('msgType').value;
+            const data = document.getElementById('msgData').value;
+            
+            if (!topic || !data) {
+                appendOutput('topic', 'Please enter topic name and message data');
+                return;
+            }
+            
+            simulateCommand(`ros2 topic pub ${topic} ${msgType} '${data}'`, 'topic');
+            
+            publishingInterval = setInterval(() => {
+                appendOutput('topic', `Publishing to ${topic}...`);
+            }, 2000);
+        }
+
+        function stopPublishing() {
+            if (publishingInterval) {
+                clearInterval(publishingInterval);
+                publishingInterval = null;
+                appendOutput('topic', 'Publishing stopped');
+            } else {
+                appendOutput('topic', 'No active publishing session');
+            }
+        }
+
+        // Turtle Control Functions
+        function turtleForward() {
+            const twistMsg = '{"linear":{"x":2.0,"y":0.0,"z":0.0},"angular":{"x":0.0,"y":0.0,"z":0.0}}';
+            document.getElementById('pubTopic').value = '/turtle1/cmd_vel';
+            document.getElementById('msgData').value = twistMsg;
+            publishMessage();
+        }
+
+        function turtleLeft() {
+            const twistMsg = '{"linear":{"x":0.0,"y":0.0,"z":0.0},"angular":{"x":0.0,"y":0.0,"z":1.5}}';
+            document.getElementById('pubTopic').value = '/turtle1/cmd_vel';
+            document.getElementById('msgData').value = twistMsg;
+            publishMessage();
+        }
+
+        function turtleRight() {
+            const twistMsg = '{"linear":{"x":0.0,"y":0.0,"z":0.0},"angular":{"x":0.0,"y":0.0,"z":-1.5}}';
+            document.getElementById('pubTopic').value = '/turtle1/cmd_vel';
+            document.getElementById('msgData').value = twistMsg;
+            publishMessage();
+        }
+
+        function turtleStop() {
+            const twistMsg = '{"linear":{"x":0.0,"y":0.0,"z":0.0},"angular":{"x":0.0,"y":0.0,"z":0.0}}';
+            document.getElementById('pubTopic').value = '/turtle1/cmd_vel';
+            document.getElementById('msgData').value = twistMsg;
+            publishMessage();
+        }
+
+        function emergencyStop() {
+            appendOutput(activeTab, 'EMERGENCY STOP ACTIVATED');
+            turtleStop();
+            if (publishingInterval) {
+                clearInterval(publishingInterval);
+                publishingInterval = null;
+            }
+        }
+
+        function resetPose() {
+            simulateCommand('ros2 service call /reset std_srvs/srv/Empty', 'topic');
+            setTimeout(() => {
+                appendOutput('topic', 'Turtle pose reset to center');
+            }, 1000);
+        }
+
+        // Service Management Functions
+        function listServices() {
+            simulateCommand('ros2 service list', 'service');
+            setTimeout(() => {
+                const serviceList = document.getElementById('serviceList');
+                serviceList.innerHTML = `
+                    <div class="service-item" onclick="selectService('/turtle1/set_pen')">/turtle1/set_pen</div>
+                    <div class="service-item" onclick="selectService('/turtle1/teleport_absolute')">/turtle1/teleport_absolute</div>
+                    <div class="service-item" onclick="selectService('/clear')">/clear</div>
+                    <div class="service-item" onclick="selectService('/reset')">/reset</div>
+                `;
+            }, 1500);
+        }
+
+        function selectService(serviceName) {
+            document.getElementById('serviceName').value = serviceName;
+        }
+
+        function getServiceInfo() {
+            const serviceName = document.getElementById('serviceName').value;
+            if (!serviceName) {
+                appendOutput('service', 'Please enter a service name');
+                return;
+            }
+            simulateCommand(`ros2 service type ${serviceName}`, 'service');
+            setTimeout(() => {
+                appendOutput('service', `Service: ${serviceName}`);
+                appendOutput('service', 'Type: turtlesim/srv/SetPen');
+                appendOutput('service', 'Request fields: r, g, b, width, off');
+                appendOutput('service', 'Response fields: (none)');
+            }, 1500);
+        }
+
+        function callService() {
+            const serviceName = document.getElementById('serviceName').value;
+            if (!serviceName) {
+                appendOutput('service', 'Please enter a service name');
+                return;
+            }
+            simulateCommand(`ros2 service call ${serviceName}`, 'service');
+        }
+
+        function executeServiceCall() {
+            const serviceName = document.getElementById('serviceName').value;
+            const serviceType = document.getElementById('serviceType').value;
+            const data = document.getElementById('serviceData').value;
+            
+            if (!serviceName) {
+                appendOutput('service', 'Please enter a service name');
+                return;
+            }
+            
+            const command = `ros2 service call ${serviceName} ${serviceType} '${data}'`;
+            simulateCommand(command, 'service');
+            setTimeout(() => {
+                appendOutput('service', `Service ${serviceName} called successfully`);
+                appendOutput('service', 'Response: success=True');
+            }, 1500);
+        }
+
+        // Package Management Functions
+        function listPackages() {
+            simulateCommand('ros2 pkg list', 'package');
+            setTimeout(() => {
+                appendOutput('package', 'Installed packages:');
+                appendOutput('package', '  - ament_cmake');
+                appendOutput('package', '  - geometry_msgs');
+                appendOutput('package', '  - rclcpp');
+                appendOutput('package', '  - std_msgs');
+                appendOutput('package', '  - turtlesim');
+                appendOutput('package', '  - ... (247 total packages)');
+            }, 2000);
+        }
+
+        function getPackageInfo() {
+            const packageName = document.getElementById('packageName').value;
+            if (!packageName) {
+                appendOutput('package', 'Please enter a package name');
+                return;
+            }
+            simulateCommand(`ros2 pkg prefix ${packageName}`, 'package');
+            setTimeout(() => {
+                appendOutput('package', `Package: ${packageName}`);
+                appendOutput('package', 'Path: /opt/ros/humble/share/turtlesim');
+                appendOutput('package', 'Dependencies: geometry_msgs, std_msgs, rclcpp');
+            }, 1500);
+        }
+
+        function findPackage() {
+            const packageName = document.getElementById('packageName').value;
+            if (!packageName) {
+                appendOutput('package', 'Please enter a package name');
+                return;
+            }
+            simulateCommand(`find /opt/ros -name "*${packageName}*"`, 'package');
+            setTimeout(() => {
+                appendOutput('package', `Found packages matching "${packageName}":`);
+                appendOutput('package', '  - turtlesim');
+                appendOutput('package', '  - turtlesim_msgs');
+            }, 1500);
+        }
+
+        function buildWorkspace() {
+            const workspacePath = document.getElementById('workspacePath').value || '/home/user/ros2_ws';
+            simulateCommand(`cd ${workspacePath} && colcon build`, 'package');
+            
+            // Animate progress bar
+            let progress = 0;
+            const progressBar = document.getElementById('buildProgress');
+            const buildInterval = setInterval(() => {
+                progress += Math.random() * 15;
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(buildInterval);
+                    appendOutput('package', 'Build completed successfully!');
+                }
+                progressBar.style.width = progress + '%';
+            }, 500);
+        }
+
+        function cleanBuild() {
+            const workspacePath = document.getElementById('workspacePath').value || '/home/user/ros2_ws';
+            simulateCommand(`cd ${workspacePath} && rm -rf build install log`, 'package');
+            setTimeout(() => {
+                appendOutput('package', 'Build directories cleaned');
+            }, 1000);
+        }
+
+        function testPackages() {
+            simulateCommand('colcon test', 'package');
+            setTimeout(() => {
+                appendOutput('package', 'Running tests...');
+                appendOutput('package', 'test_basic_functionality ... PASSED');
+                appendOutput('package', 'test_integration ... PASSED');
+                appendOutput('package', 'All tests passed!');
+            }, 3000);
+        }
+
+        function createPackage() {
+            const packageName = document.getElementById('newPackageName').value;
+            const deps = document.getElementById('packageDeps').value;
+            
+            if (!packageName) {
+                appendOutput('package', 'Please enter a package name');
+                return;
+            }
+            
+            const command = `ros2 pkg create --build-type ament_cmake ${packageName} --dependencies ${deps}`;
+            simulateCommand(command, 'package');
+            setTimeout(() => {
+                appendOutput('package', `Package ${packageName} created successfully`);
+                appendOutput('package', 'Generated files:');
+                appendOutput('package', '  - package.xml');
+                appendOutput('package', '  - CMakeLists.txt');
+                appendOutput('package', '  - src/');
+                appendOutput('package', '  - include/');
+            }, 2000);
+        }
+
+        function generateInterface() {
+            appendOutput('package', 'Generating interface definitions...');
+            setTimeout(() => {
+                appendOutput('package', 'Generated message files:');
+                appendOutput('package', '  - msg/CustomMessage.msg');
+                appendOutput('package', '  - srv/CustomService.srv');
+                appendOutput('package', '  - action/CustomAction.action');
+            }, 1500);
+        }
+
+        // Workspace Management Functions
+        function sourceWorkspace() {
+            const workspacePath = document.getElementById('workspacePath').value || '/home/user/ros2_ws';
+            simulateCommand(`source ${workspacePath}/install/setup.bash`, 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', `Workspace ${workspacePath} sourced successfully`);
+            }, 1000);
+        }
+
+        function createWorkspace() {
+            simulateCommand('mkdir -p ~/new_ros2_ws/src', 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', 'New workspace created at ~/new_ros2_ws');
+                appendOutput('workspace', 'Directory structure:');
+                appendOutput('workspace', '  - src/');
+                appendOutput('workspace', 'Ready for package development');
+            }, 1500);
+        }
+
+        function switchWorkspace() {
+            appendOutput('workspace', 'Switching to new workspace...');
+            setTimeout(() => {
+                appendOutput('workspace', 'Workspace switched successfully');
+                document.querySelector('.workspace-item span').innerHTML = 
+                    '<strong>Current Workspace:</strong> /home/user/new_ros2_ws';
+            }, 1000);
+        }
+
+        function showEnvironment() {
+            simulateCommand('printenv | grep ROS', 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', 'ROS Environment Variables:');
+                appendOutput('workspace', 'ROS_VERSION=2');
+                appendOutput('workspace', 'ROS_DISTRO=humble');
+                appendOutput('workspace', 'ROS_DOMAIN_ID=0');
+                appendOutput('workspace', 'AMENT_PREFIX_PATH=/opt/ros/humble');
+            }, 1500);
+        }
+
+        function checkDependencies() {
+            simulateCommand('rosdep check --from-paths src --ignore-src', 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', 'Checking dependencies...');
+                appendOutput('workspace', 'All dependencies satisfied');
+            }, 2000);
+        }
+
+        function setDomainId() {
+            const domainId = document.getElementById('domainId').value;
+            simulateCommand(`export ROS_DOMAIN_ID=${domainId}`, 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', `ROS_DOMAIN_ID set to ${domainId}`);
+            }, 500);
+        }
+
+        function gitStatus() {
+            simulateCommand('git status', 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', 'On branch main');
+                appendOutput('workspace', 'Your branch is up to date with origin/main');
+                appendOutput('workspace', 'Changes not staged for commit:');
+                appendOutput('workspace', '  modified: src/robot_package/src/main.cpp');
+            }, 1500);
+        }
+
+        function gitPull() {
+            simulateCommand('git pull origin main', 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', 'Already up to date.');
+            }, 1500);
+        }
+
+        function gitCommit() {
+            const commitMsg = document.getElementById('commitMsg').value || 'Update configuration';
+            simulateCommand(`git add . && git commit -m "${commitMsg}"`, 'workspace');
+            setTimeout(() => {
+                appendOutput('workspace', `Committed changes: ${commitMsg}`);
+                appendOutput('workspace', '1 file changed, 5 insertions(+), 2 deletions(-)');
+            }, 1500);
+        }
+
+        // Monitoring Functions
+        function refreshStatus() {
+            simulateCommand('ros2 daemon status', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'System status refreshed');
+                appendOutput('monitoring', 'ROS2 Daemon: Active');
+                appendOutput('monitoring', 'Discovery: Operational');
+                appendOutput('monitoring', 'Network: 192.168.1.100');
+            }, 1500);
+            
+            // Update performance metrics
+            updatePerformanceMetrics();
+        }
+
+        function updatePerformanceMetrics() {
+            document.getElementById('cpuUsage').textContent = (Math.random() * 40 + 10).toFixed(1) + '%';
+            document.getElementById('memUsage').textContent = (Math.random() * 3 + 1).toFixed(1) + 'GB / 8GB';
+            document.getElementById('netUsage').textContent = (Math.random() * 200 + 50).toFixed(0) + ' KB/s';
+        }
+
+        function showPerformance() {
+            appendOutput('monitoring', 'Detailed Performance Metrics:');
+            appendOutput('monitoring', '='.repeat(40));
+            appendOutput('monitoring', 'CPU Usage: 23.4% (avg over 1min)');
+            appendOutput('monitoring', 'Memory Usage: 2.1GB / 8GB (26.3%)');
+            appendOutput('monitoring', 'Disk I/O: Read 45MB/s, Write 12MB/s');
+            appendOutput('monitoring', 'Network: RX 145KB/s, TX 67KB/s');
+            appendOutput('monitoring', 'Active Processes: 47');
+            appendOutput('monitoring', 'ROS2 Nodes: 8 running');
+        }
+
+        function runDiagnostics() {
+            simulateCommand('ros2 run diagnostic_aggregator aggregator_node', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'Running full system diagnostics...');
+                appendOutput('monitoring', '✅ Node health: All OK');
+                appendOutput('monitoring', '✅ Topic connectivity: All OK');
+                appendOutput('monitoring', '⚠️  CPU temperature: 67°C (Warning)');
+                appendOutput('monitoring', '✅ Memory usage: Normal');
+                appendOutput('monitoring', '✅ Network latency: 2ms');
+            }, 3000);
+        }
+
+        function checkTopicHz() {
+            simulateCommand('ros2 topic hz /turtle1/cmd_vel', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'Topic frequency analysis:');
+                appendOutput('monitoring', '/turtle1/cmd_vel: 10.2 Hz');
+                appendOutput('monitoring', '/turtle1/pose: 62.5 Hz');
+                appendOutput('monitoring', '/parameter_events: 0.1 Hz');
+            }, 2000);
+        }
+
+        function networkScan() {
+            simulateCommand('nmap -sn 192.168.1.0/24', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'Network scan results:');
+                appendOutput('monitoring', '192.168.1.1 - Router');
+                appendOutput('monitoring', '192.168.1.100 - This computer');
+                appendOutput('monitoring', '192.168.1.105 - Robot (turtlebot3)');
+                appendOutput('monitoring', '192.168.1.110 - Mobile device');
+            }, 3000);
+        }
+
+        function showLogs() {
+            simulateCommand('ros2 log list', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'Recent log entries:');
+                appendOutput('monitoring', '[INFO] [turtlesim]: Starting turtle simulation');
+                appendOutput('monitoring', '[WARN] [teleop]: No joystick detected');
+                appendOutput('monitoring', '[INFO] [robot_state]: Publishing transforms');
+                appendOutput('monitoring', '[ERROR] [sensor]: Connection timeout');
+            }, 1500);
+        }
+
+        function clearLogs() {
+            simulateCommand('ros2 log clear', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'All logs cleared');
+            }, 500);
+        }
+
+        function exportLogs() {
+            simulateCommand('ros2 log export --output ~/ros_logs.txt', 'monitoring');
+            setTimeout(() => {
+                appendOutput('monitoring', 'Logs exported to ~/ros_logs.txt');
+                appendOutput('monitoring', 'File size: 2.3MB');
+                appendOutput('monitoring', 'Entries: 15,432');
+            }, 1500);
+        }
+
+        // Quick Actions
+        function quickActions() {
+            const menu = document.getElementById('quickActionsMenu');
+            menu.classList.toggle('show');
+        }
+
+        function quickLaunch() {
+            document.getElementById('launchPackage').value = 'turtlesim';
+            document.getElementById('launchFile').value = 'turtlesim_node';
+            showTab('nodes');
+            launchFile();
+            document.getElementById('quickActionsMenu').classList.remove('show');
+        }
+
+        function refreshAll() {
+            appendOutput(activeTab, 'Refreshing all data...');
+            listNodes();
+            listTopics();
+            listServices();
+            refreshStatus();
+            document.getElementById('quickActionsMenu').classList.remove('show');
+        }
+
+        // Initialize monitoring
+        function initializeMonitoring() {
+            // Update performance metrics every 5 seconds
+            monitoringInterval = setInterval(updatePerformanceMetrics, 5000);
+            
+            // Add some initial alerts
+            setTimeout(() => {
+                const alertsList = document.getElementById('alertsList');
+                const newAlert = document.createElement('div');
+                newAlert.className = 'alert';
+                newAlert.innerHTML = '📡 New node detected: /camera_driver';
+                alertsList.appendChild(newAlert);
+            }, 10000);
+        }
+
+        // Close quick actions menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('quickActionsMenu');
+            const fab = document.querySelector('.floating-action');
+            
+            if (!menu.contains(event.target) && !fab.contains(event.target)) {
+                menu.classList.remove('show');
+            }
+        });
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeMonitoring();
+            appendOutput('node', 'ROS2 GUI Manager initialized successfully');
+            appendOutput('topic', 'Topic management ready');
+            appendOutput('service', 'Service interface ready');
+            appendOutput('package', 'Package management ready');
+            appendOutput('workspace', 'Workspace environment ready');
+            appendOutput('monitoring', 'System monitoring active');
+        });
+
+        // Cleanup intervals when page unloads
+        window.addEventListener('beforeunload', function() {
+            if (publishingInterval) clearInterval(publishingInterval);
+            if (monitoringInterval) clearInterval(monitoringInterval);
+        });
+    </script>
+</body>
+</html>

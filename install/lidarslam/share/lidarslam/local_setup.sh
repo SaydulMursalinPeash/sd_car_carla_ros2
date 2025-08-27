@@ -1,1 +1,0 @@
-/home/peash/sd_car/build/lidarslam/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,16 @@
+digraph G {
+"hero" -> "hero/rgb_view"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/imu"[label=" Broadcaster: default_authority\nAverage rate: 20.526\nBuffer length: 1.9\nMost recent transform: 3801.338845\nOldest transform: 3799.438845\n"];
+"hero" -> "hero/semantic_segmentation_front"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/radar_front"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/lidar"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/semantic_lidar"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/depth_front"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/gnss"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/dvs_front"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.338845\nOldest transform: 3799.488845\n"];
+"hero" -> "hero/rgb_front"[label=" Broadcaster: default_authority\nAverage rate: 20.541\nBuffer length: 1.85\nMost recent transform: 3801.388845\nOldest transform: 3799.538845\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1756323844.5815735"[ shape=plaintext ] ;
+}->"hero";
+}

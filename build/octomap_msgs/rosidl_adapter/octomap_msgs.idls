@@ -1,4 +1,0 @@
-/home/peash/sd_car/build/octomap_msgs/rosidl_adapter/octomap_msgs:msg/Octomap.idl
-/home/peash/sd_car/build/octomap_msgs/rosidl_adapter/octomap_msgs:msg/OctomapWithPose.idl
-/home/peash/sd_car/build/octomap_msgs/rosidl_adapter/octomap_msgs:srv/BoundingBoxQuery.idl
-/home/peash/sd_car/build/octomap_msgs/rosidl_adapter/octomap_msgs:srv/GetOctomap.idl

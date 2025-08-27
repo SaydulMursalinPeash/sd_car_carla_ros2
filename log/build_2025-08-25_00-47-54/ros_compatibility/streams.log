@@ -1,0 +1,48 @@
+[1.429s] Invoking command in '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility': PYTHONPATH=/home/peash/sd_car/build/ros_compatibility/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros_compatibility build --build-base /home/peash/sd_car/build/ros_compatibility/build install --record /home/peash/sd_car/build/ros_compatibility/install.log --single-version-externally-managed install_data
+[1.647s] running egg_info
+[1.647s] creating ../../../build/ros_compatibility/ros_compatibility.egg-info
+[1.647s] writing ../../../build/ros_compatibility/ros_compatibility.egg-info/PKG-INFO
+[1.647s] writing dependency_links to ../../../build/ros_compatibility/ros_compatibility.egg-info/dependency_links.txt
+[1.647s] writing requirements to ../../../build/ros_compatibility/ros_compatibility.egg-info/requires.txt
+[1.647s] writing top-level names to ../../../build/ros_compatibility/ros_compatibility.egg-info/top_level.txt
+[1.648s] writing manifest file '../../../build/ros_compatibility/ros_compatibility.egg-info/SOURCES.txt'
+[1.648s] reading manifest file '../../../build/ros_compatibility/ros_compatibility.egg-info/SOURCES.txt'
+[1.649s] writing manifest file '../../../build/ros_compatibility/ros_compatibility.egg-info/SOURCES.txt'
+[1.649s] running build
+[1.649s] running build_py
+[1.649s] creating /home/peash/sd_car/build/ros_compatibility/build
+[1.649s] creating /home/peash/sd_car/build/ros_compatibility/build/lib
+[1.649s] creating /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.649s] copying src/ros_compatibility/callback_groups.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.649s] copying src/ros_compatibility/exceptions.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.649s] copying src/ros_compatibility/__init__.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.649s] copying src/ros_compatibility/logging.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.649s] copying src/ros_compatibility/node.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.649s] copying src/ros_compatibility/core.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.650s] copying src/ros_compatibility/qos.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.650s] copying src/ros_compatibility/executors.py -> /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility
+[1.650s] running install
+[1.650s] running install_lib
+[1.650s] creating /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.650s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/callback_groups.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.650s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/exceptions.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.650s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/__init__.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.651s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/logging.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.651s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/node.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.651s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/core.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.651s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/qos.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.651s] copying /home/peash/sd_car/build/ros_compatibility/build/lib/ros_compatibility/executors.py -> /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility
+[1.651s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/callback_groups.py to callback_groups.cpython-310.pyc
+[1.651s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/exceptions.py to exceptions.cpython-310.pyc
+[1.651s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/__init__.py to __init__.cpython-310.pyc
+[1.652s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/logging.py to logging.cpython-310.pyc
+[1.652s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/node.py to node.cpython-310.pyc
+[1.653s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/core.py to core.cpython-310.pyc
+[1.653s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/qos.py to qos.cpython-310.pyc
+[1.654s] byte-compiling /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility/executors.py to executors.cpython-310.pyc
+[1.654s] running install_data
+[1.654s] running install_egg_info
+[1.655s] Copying ../../../build/ros_compatibility/ros_compatibility.egg-info to /home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages/ros_compatibility-0.0.0-py3.10.egg-info
+[1.655s] running install_scripts
+[1.669s] writing list of installed files to '/home/peash/sd_car/build/ros_compatibility/install.log'
+[1.744s] Invoked command in '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility' returned '0': PYTHONPATH=/home/peash/sd_car/build/ros_compatibility/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/ros_compatibility/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros_compatibility build --build-base /home/peash/sd_car/build/ros_compatibility/build install --record /home/peash/sd_car/build/ros_compatibility/install.log --single-version-externally-managed install_data

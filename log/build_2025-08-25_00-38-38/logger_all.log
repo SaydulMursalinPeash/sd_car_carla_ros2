@@ -1,0 +1,778 @@
+[0.062s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.062s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7fdc225773d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fdc22576d40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fdc22576d40>>, mixin_verb=('build',))
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.157s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/peash/sd_car'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'ros'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extensions ['cmake', 'python']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'cmake'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'python'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extensions ['python_setup_py']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(js) by extension 'python_setup_py'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/3d_slam) by extension 'ros'
+[0.172s] DEBUG:colcon.colcon_core.package_identification:Package 'src/3d_slam' with type 'ros.ament_python' and name '3d_slam'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'ros'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extensions ['cmake', 'python']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'cmake'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'python'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extensions ['python_setup_py']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge) by extension 'python_setup_py'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_control) by extension 'ros'
+[0.175s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ackermann_control' with type 'ros.ament_python' and name 'carla_ackermann_control'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ackermann_msgs) by extension 'ros'
+[0.177s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ackermann_msgs' with type 'ros.ament_cmake' and name 'carla_ackermann_msgs'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extension 'colcon_pkg'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extensions ['colcon_meta']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_agent) by extension 'ros'
+[0.179s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ad_agent' with type 'ros.ament_python' and name 'carla_ad_agent'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ad_demo) by extension 'ros'
+[0.180s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ad_demo' with type 'ros.ament_cmake' and name 'carla_ad_demo'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_common) by extension 'ros'
+[0.181s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_common' with type 'ros.ament_python' and name 'carla_common'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extension 'colcon_pkg'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extensions ['colcon_meta']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extension 'colcon_meta'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extensions ['ros']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_manual_control) by extension 'ros'
+[0.183s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_manual_control' with type 'ros.ament_python' and name 'carla_manual_control'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extension 'ignore'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extension 'ignore_ament_install'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extensions ['colcon_pkg']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_msgs) by extension 'ros'
+[0.185s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_msgs' with type 'ros.ament_cmake' and name 'carla_msgs'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extension 'ignore'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extension 'ignore_ament_install'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extensions ['colcon_pkg']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extension 'colcon_pkg'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extensions ['colcon_meta']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extension 'colcon_meta'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extensions ['ros']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_bridge) by extension 'ros'
+[0.187s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ros_bridge' with type 'ros.ament_python' and name 'carla_ros_bridge'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extension 'ignore'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extension 'ignore_ament_install'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extensions ['colcon_pkg']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extension 'colcon_pkg'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extensions ['colcon_meta']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extension 'colcon_meta'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extensions ['ros']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner) by extension 'ros'
+[0.189s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ros_scenario_runner' with type 'ros.ament_python' and name 'carla_ros_scenario_runner'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extensions ['ignore', 'ignore_ament_install']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extension 'ignore'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extension 'ignore_ament_install'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extensions ['colcon_pkg']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extension 'colcon_pkg'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extensions ['colcon_meta']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extension 'colcon_meta'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extensions ['ros']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_ros_scenario_runner_types) by extension 'ros'
+[0.191s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_ros_scenario_runner_types' with type 'ros.ament_cmake' and name 'carla_ros_scenario_runner_types'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extensions ['ignore', 'ignore_ament_install']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extension 'ignore'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extension 'ignore_ament_install'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extensions ['colcon_pkg']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extension 'colcon_pkg'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extensions ['colcon_meta']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extension 'colcon_meta'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extensions ['ros']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_spawn_objects) by extension 'ros'
+[0.193s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_spawn_objects' with type 'ros.ament_python' and name 'carla_spawn_objects'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_twist_to_control) by extension 'ros'
+[0.194s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_twist_to_control' with type 'ros.ament_python' and name 'carla_twist_to_control'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_walker_agent) by extension 'ros'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_walker_agent' with type 'ros.ament_python' and name 'carla_walker_agent'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_publisher) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_waypoint_publisher' with type 'ros.ament_python' and name 'carla_waypoint_publisher'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/carla_waypoint_types) by extension 'ros'
+[0.200s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/carla_waypoint_types' with type 'ros.ament_cmake' and name 'carla_waypoint_types'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docker/content) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/docs/images) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/packaging/debian/source) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/pcl_recorder) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/pcl_recorder' with type 'ros.ament_cmake' and name 'pcl_recorder'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/ros_compatibility) by extension 'ros'
+[0.206s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/ros_compatibility' with type 'ros.ament_python' and name 'ros_compatibility'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rqt_carla_control) by extension 'ros'
+[0.207s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/rqt_carla_control' with type 'ros.ament_python' and name 'rqt_carla_control'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/carla-ros-bridge/rviz_carla_plugin) by extension 'ros'
+[0.209s] DEBUG:colcon.colcon_core.package_identification:Package 'src/carla-ros-bridge/rviz_carla_plugin' with type 'ros.ament_cmake' and name 'rviz_carla_plugin'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/depth_pointcloud) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/depth_pointcloud' with type 'ros.ament_cmake' and name 'depth_pointcloud'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/navigation' with type 'ros.ament_python' and name 'navigation'
+[0.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/sdv_slam' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/lidarslam' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/scanmatcher' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/pointcloud_to_laserscan' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/octomap_mapping' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/octomap_server' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/octomap_ros' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/octomap_msgs' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/graph_based_slam' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.224s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/ndt_omp_ros2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/lidarslam_msgs' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/peash/sd_car/install/lego_loam_sr' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/sdv_slam' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/lidarslam' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/scanmatcher' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/pointcloud_to_laserscan' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/octomap_mapping' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/octomap_server' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/octomap_ros' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/octomap_msgs' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/graph_based_slam' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/ndt_omp_ros2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/lidarslam_msgs' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/lego_loam_sr' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.225s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/peash/sd_car/install/cloud_msgs' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.226s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 24 installed packages in /home/peash/sd_car/install
+[0.226s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/peash/sim_ws/install
+[0.227s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 424 installed packages in /opt/ros/humble
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'cmake_args' from command line to 'None'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'cmake_target' from command line to 'None'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'cmake_clean_first' from command line to 'False'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'cmake_force_configure' from command line to 'False'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'ament_cmake_args' from command line to 'None'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.256s] Level 5:colcon.colcon_core.verb:set package '3d_slam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.256s] DEBUG:colcon.colcon_core.verb:Building package '3d_slam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/3d_slam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/3d_slam', 'merge_install': False, 'path': '/home/peash/sd_car/src/3d_slam', 'symlink_install': False, 'test_result_base': None}
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'cmake_target' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.257s] DEBUG:colcon.colcon_core.verb:Building package 'carla_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_common', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_common', 'symlink_install': False, 'test_result_base': None}
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'cmake_target' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.257s] DEBUG:colcon.colcon_core.verb:Building package 'carla_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_msgs', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'cmake_target' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'cmake_clean_cache' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'cmake_clean_first' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'cmake_force_configure' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'ament_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'catkin_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner_types' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.257s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ros_scenario_runner_types' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ros_scenario_runner_types', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ros_scenario_runner_types', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ros_scenario_runner_types', 'symlink_install': False, 'test_result_base': None}
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'cmake_target' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.257s] Level 5:colcon.colcon_core.verb:set package 'carla_twist_to_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.257s] DEBUG:colcon.colcon_core.verb:Building package 'carla_twist_to_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_twist_to_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_twist_to_control', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_twist_to_control', 'symlink_install': False, 'test_result_base': None}
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'cmake_target' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'cmake_clean_cache' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'cmake_clean_first' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'cmake_force_configure' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'ament_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'catkin_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_types' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.258s] DEBUG:colcon.colcon_core.verb:Building package 'carla_waypoint_types' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_waypoint_types', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_waypoint_types', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_waypoint_types', 'symlink_install': False, 'test_result_base': None}
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'cmake_target' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'cmake_clean_cache' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'cmake_clean_first' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'cmake_force_configure' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'ament_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'catkin_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'depth_pointcloud' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.258s] DEBUG:colcon.colcon_core.verb:Building package 'depth_pointcloud' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/depth_pointcloud', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/depth_pointcloud', 'merge_install': False, 'path': '/home/peash/sd_car/src/depth_pointcloud', 'symlink_install': False, 'test_result_base': None}
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_target' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.258s] DEBUG:colcon.colcon_core.verb:Building package 'navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/navigation', 'merge_install': False, 'path': '/home/peash/sd_car/src/navigation', 'symlink_install': False, 'test_result_base': None}
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'cmake_target' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'cmake_clean_cache' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'cmake_clean_first' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'cmake_force_configure' from command line to 'False'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'ament_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'catkin_cmake_args' from command line to 'None'
+[0.258s] Level 5:colcon.colcon_core.verb:set package 'ros_compatibility' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.258s] DEBUG:colcon.colcon_core.verb:Building package 'ros_compatibility' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/ros_compatibility', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/ros_compatibility', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility', 'symlink_install': False, 'test_result_base': None}
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'cmake_target' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'rqt_carla_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.259s] DEBUG:colcon.colcon_core.verb:Building package 'rqt_carla_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/rqt_carla_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/rqt_carla_control', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/rqt_carla_control', 'symlink_install': False, 'test_result_base': None}
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'cmake_target' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.259s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ackermann_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ackermann_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ackermann_msgs', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'cmake_target' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.259s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ad_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ad_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ad_agent', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ad_agent', 'symlink_install': False, 'test_result_base': None}
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'cmake_target' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_manual_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.259s] DEBUG:colcon.colcon_core.verb:Building package 'carla_manual_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_manual_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_manual_control', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_manual_control', 'symlink_install': False, 'test_result_base': None}
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'cmake_args' from command line to 'None'
+[0.259s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_scenario_runner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.260s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ros_scenario_runner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ros_scenario_runner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ros_scenario_runner', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ros_scenario_runner', 'symlink_install': False, 'test_result_base': None}
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'catkin_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_spawn_objects' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.260s] DEBUG:colcon.colcon_core.verb:Building package 'carla_spawn_objects' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_spawn_objects', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_spawn_objects', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_spawn_objects', 'symlink_install': False, 'test_result_base': None}
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_walker_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.260s] DEBUG:colcon.colcon_core.verb:Building package 'carla_walker_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_walker_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_walker_agent', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_walker_agent', 'symlink_install': False, 'test_result_base': None}
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'catkin_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'carla_waypoint_publisher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.260s] DEBUG:colcon.colcon_core.verb:Building package 'carla_waypoint_publisher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_waypoint_publisher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_waypoint_publisher', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_waypoint_publisher', 'symlink_install': False, 'test_result_base': None}
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'rviz_carla_plugin' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'rviz_carla_plugin' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/rviz_carla_plugin', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/rviz_carla_plugin', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/rviz_carla_plugin', 'symlink_install': False, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ros_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ros_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ros_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ros_bridge', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ros_bridge', 'symlink_install': False, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ackermann_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ackermann_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ackermann_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ackermann_control', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ackermann_control', 'symlink_install': False, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'carla_ad_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'carla_ad_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/carla_ad_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/carla_ad_demo', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/carla_ad_demo', 'symlink_install': False, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'ament_cmake_args' from command line to 'None'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'catkin_cmake_args' from command line to 'None'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'pcl_recorder' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.262s] DEBUG:colcon.colcon_core.verb:Building package 'pcl_recorder' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/peash/sd_car/build/pcl_recorder', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/peash/sd_car/install/pcl_recorder', 'merge_install': False, 'path': '/home/peash/sd_car/src/carla-ros-bridge/pcl_recorder', 'symlink_install': False, 'test_result_base': None}
+[0.262s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.262s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.263s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/carla_msgs' with build type 'ament_cmake'
+[0.263s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/peash/sd_car/src/carla-ros-bridge/carla_msgs'
+[0.264s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.264s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.264s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.268s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility' with build type 'ament_python'
+[0.268s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_compatibility', 'ament_prefix_path')
+[0.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/ros_compatibility/share/ros_compatibility/hook/ament_prefix_path.ps1'
+[0.268s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/ros_compatibility/share/ros_compatibility/hook/ament_prefix_path.dsv'
+[0.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/ros_compatibility/share/ros_compatibility/hook/ament_prefix_path.sh'
+[0.269s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.269s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.272s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/carla_common' with build type 'ament_python'
+[0.272s] Level 1:colcon.colcon_core.shell:create_environment_hook('carla_common', 'ament_prefix_path')
+[0.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_common/share/carla_common/hook/ament_prefix_path.ps1'
+[0.272s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/carla_common/share/carla_common/hook/ament_prefix_path.dsv'
+[0.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_common/share/carla_common/hook/ament_prefix_path.sh'
+[0.273s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.273s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.276s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/carla_ros_scenario_runner_types' with build type 'ament_cmake'
+[0.276s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/peash/sd_car/src/carla-ros-bridge/carla_ros_scenario_runner_types'
+[0.276s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.276s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.280s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/carla_waypoint_types' with build type 'ament_cmake'
+[0.280s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/peash/sd_car/src/carla-ros-bridge/carla_waypoint_types'
+[0.280s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.280s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.283s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/carla_twist_to_control' with build type 'ament_python'
+[0.283s] Level 1:colcon.colcon_core.shell:create_environment_hook('carla_twist_to_control', 'ament_prefix_path')
+[0.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_twist_to_control/share/carla_twist_to_control/hook/ament_prefix_path.ps1'
+[0.283s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/carla_twist_to_control/share/carla_twist_to_control/hook/ament_prefix_path.dsv'
+[0.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_twist_to_control/share/carla_twist_to_control/hook/ament_prefix_path.sh'
+[0.284s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.284s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.287s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/peash/sd_car/src/3d_slam' with build type 'ament_python'
+[0.287s] Level 1:colcon.colcon_core.shell:create_environment_hook('3d_slam', 'ament_prefix_path')
+[0.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/3d_slam/share/3d_slam/hook/ament_prefix_path.ps1'
+[0.288s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/3d_slam/share/3d_slam/hook/ament_prefix_path.dsv'
+[0.288s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/3d_slam/share/3d_slam/hook/ament_prefix_path.sh'
+[0.288s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.288s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.291s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/peash/sd_car/src/depth_pointcloud' with build type 'ament_cmake'
+[0.291s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/peash/sd_car/src/depth_pointcloud'
+[0.291s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.291s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.295s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/peash/sd_car/src/navigation' with build type 'ament_python'
+[0.295s] Level 1:colcon.colcon_core.shell:create_environment_hook('navigation', 'ament_prefix_path')
+[0.295s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/navigation/share/navigation/hook/ament_prefix_path.ps1'
+[0.296s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/navigation/share/navigation/hook/ament_prefix_path.dsv'
+[0.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/navigation/share/navigation/hook/ament_prefix_path.sh'
+[0.296s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.296s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.299s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/peash/sd_car/src/carla-ros-bridge/rqt_carla_control' with build type 'ament_python'
+[0.299s] Level 1:colcon.colcon_core.shell:create_environment_hook('rqt_carla_control', 'ament_prefix_path')
+[0.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/hook/ament_prefix_path.ps1'
+[0.300s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/hook/ament_prefix_path.dsv'
+[0.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/rqt_carla_control/share/rqt_carla_control/hook/ament_prefix_path.sh'
+[0.300s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.300s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/carla_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_msgs -- -j16 -l16
+[0.457s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/peash/sd_car/src/carla-ros-bridge/ros_compatibility'
+[0.457s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.457s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.608s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/peash/sd_car/src/carla-ros-bridge/carla_common'
+[0.608s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.608s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.613s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/carla_ros_scenario_runner_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_ros_scenario_runner_types -- -j16 -l16
+[0.614s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_waypoint_types -- -j16 -l16
+[0.780s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/peash/sd_car/src/carla-ros-bridge/carla_twist_to_control'
+[0.780s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.780s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.942s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/peash/sd_car/src/3d_slam'
+[0.942s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.942s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.949s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/depth_pointcloud': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/depth_pointcloud -- -j16 -l16
+[1.095s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/peash/sd_car/src/navigation'
+[1.096s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.096s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/peash/sd_car/build/carla_msgs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_msgs -- -j16 -l16
+[1.104s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(carla_msgs)
+[1.105s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs' for CMake module files
+[1.105s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs' for CMake config files
+[1.105s] Level 1:colcon.colcon_core.shell:create_environment_hook('carla_msgs', 'cmake_prefix_path')
+[1.106s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/hook/cmake_prefix_path.ps1'
+[1.106s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/hook/cmake_prefix_path.dsv'
+[1.106s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/hook/cmake_prefix_path.sh'
+[1.106s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs/lib'
+[1.106s] Level 1:colcon.colcon_core.shell:create_environment_hook('carla_msgs', 'ld_library_path_lib')
+[1.106s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/hook/ld_library_path_lib.ps1'
+[1.107s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/hook/ld_library_path_lib.dsv'
+[1.107s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/hook/ld_library_path_lib.sh'
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs/bin'
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs/lib/pkgconfig/carla_msgs.pc'
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs/lib/python3.10/site-packages'
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/peash/sd_car/install/carla_msgs/bin'
+[1.107s] INFO:colcon.colcon_core.shell:Creating package script '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/package.ps1'
+[1.108s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/package.dsv'
+[1.108s] INFO:colcon.colcon_core.shell:Creating package script '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/package.sh'
+[1.109s] INFO:colcon.colcon_core.shell:Creating package script '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/package.bash'
+[1.109s] INFO:colcon.colcon_core.shell:Creating package script '/home/peash/sd_car/install/carla_msgs/share/carla_msgs/package.zsh'
+[1.109s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/peash/sd_car/install/carla_msgs/share/colcon-core/packages/carla_msgs)
+[1.110s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/peash/sd_car/build/carla_waypoint_types' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_waypoint_types -- -j16 -l16
+[1.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/carla_waypoint_types
+[1.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/peash/sd_car/build/carla_ros_scenario_runner_types' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_ros_scenario_runner_types -- -j16 -l16
+[1.118s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/carla_ros_scenario_runner_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/carla_ros_scenario_runner_types
+[1.118s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/peash/sd_car/build/depth_pointcloud' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/depth_pointcloud -- -j16 -l16
+[1.119s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/peash/sd_car/build/depth_pointcloud': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/depth_pointcloud
+[1.265s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/peash/sd_car/src/carla-ros-bridge/rqt_carla_control'
+[1.265s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.265s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[1.280s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.283s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.283s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.283s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.289s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.289s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/peash/sd_car/install/local_setup.ps1'
+[1.289s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/peash/sd_car/install/_local_setup_util_ps1.py'
+[1.290s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/peash/sd_car/install/setup.ps1'
+[1.292s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/peash/sd_car/install/local_setup.sh'
+[1.292s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/peash/sd_car/install/_local_setup_util_sh.py'
+[1.292s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/peash/sd_car/install/setup.sh'
+[1.293s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/peash/sd_car/install/local_setup.bash'
+[1.294s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/peash/sd_car/install/setup.bash'
+[1.295s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/peash/sd_car/install/local_setup.zsh'
+[1.295s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/peash/sd_car/install/setup.zsh'

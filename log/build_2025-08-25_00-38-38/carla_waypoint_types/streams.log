@@ -1,0 +1,25 @@
+[0.334s] Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_waypoint_types -- -j16 -l16
+[0.822s] [  2%] Built target carla_waypoint_types__cpp
+[0.822s] [ 12%] Built target carla_waypoint_types__rosidl_generator_c
+[0.822s] [ 12%] Built target ament_cmake_python_copy_carla_waypoint_types
+[0.822s] [ 23%] Built target carla_waypoint_types__rosidl_typesupport_cpp
+[0.822s] [ 44%] Built target carla_waypoint_types__rosidl_typesupport_introspection_cpp
+[0.822s] [ 44%] Built target carla_waypoint_types__rosidl_typesupport_fastrtps_cpp
+[0.822s] [ 55%] Built target carla_waypoint_types__rosidl_typesupport_fastrtps_c
+[0.822s] [ 65%] Built target carla_waypoint_types__rosidl_typesupport_c
+[0.822s] [ 76%] Built target carla_waypoint_types__rosidl_typesupport_introspection_c
+[0.822s] [ 76%] Built target carla_waypoint_types
+[0.822s] [ 78%] Built target carla_waypoint_types__py
+[0.822s] [ 87%] Built target carla_waypoint_types__rosidl_generator_py
+[0.822s] [ 91%] Built target carla_waypoint_types__rosidl_typesupport_introspection_c__pyext
+[0.822s] [ 97%] Built target carla_waypoint_types__rosidl_typesupport_c__pyext
+[0.822s] [100%] Built target carla_waypoint_types__rosidl_typesupport_fastrtps_c__pyext
+[0.822s] running egg_info
+[0.822s] writing carla_waypoint_types.egg-info/PKG-INFO
+[0.822s] writing dependency_links to carla_waypoint_types.egg-info/dependency_links.txt
+[0.822s] writing top-level names to carla_waypoint_types.egg-info/top_level.txt
+[0.822s] reading manifest file 'carla_waypoint_types.egg-info/SOURCES.txt'
+[0.822s] writing manifest file 'carla_waypoint_types.egg-info/SOURCES.txt'
+[0.823s] [100%] Built target ament_cmake_python_build_carla_waypoint_types_egg
+[0.830s] Invoked command in '/home/peash/sd_car/build/carla_waypoint_types' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/carla_waypoint_types -- -j16 -l16
+[0.837s] Invoking command in '/home/peash/sd_car/build/carla_waypoint_types': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/carla_waypoint_types

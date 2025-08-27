@@ -1,0 +1,175 @@
+[0.617s] Invoking command in '/home/peash/sd_car/build/depth_pointcloud': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake /home/peash/sd_car/src/depth_pointcloud -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/depth_pointcloud
+[0.778s] -- The C compiler identification is GNU 11.4.0
+[0.778s] -- The CXX compiler identification is GNU 7.5.0
+[0.778s] -- Detecting C compiler ABI info
+[0.778s] -- Detecting C compiler ABI info - done
+[0.778s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.778s] -- Detecting C compile features
+[0.778s] -- Detecting C compile features - done
+[0.779s] -- Detecting CXX compiler ABI info
+[0.815s] -- Detecting CXX compiler ABI info - done
+[0.819s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.819s] -- Detecting CXX compile features
+[0.820s] -- Detecting CXX compile features - done
+[0.823s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.928s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.970s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.029s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[1.097s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.106s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.119s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.136s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.162s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.223s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.227s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.339s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.367s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.417s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.433s] -- Looking for pthread.h
+[1.502s] -- Looking for pthread.h - found
+[1.502s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.560s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.561s] -- Found Threads: TRUE  
+[1.612s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.644s] -- Found image_geometry: 3.2.1 (/opt/ros/humble/share/image_geometry/cmake)
+[1.658s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[1.675s] -- Checking for module 'eigen3'
+[1.695s] --   Found eigen3, version 3.3.7
+[1.742s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.742s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.773s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[1.790s] -- Checking for module 'flann'
+[1.803s] --   Found flann, version 1.9.1
+[1.838s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.838s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.865s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.871s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[2.005s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[2.005s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[2.007s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[2.016s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[2.031s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[2.040s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[2.135s] -- Found X11: /usr/include   
+[2.135s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[2.228s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[2.228s] -- Looking for gethostbyname
+[2.359s] -- Looking for gethostbyname - found
+[2.359s] -- Looking for connect
+[2.457s] -- Looking for connect - found
+[2.457s] -- Looking for remove
+[2.554s] -- Looking for remove - found
+[2.554s] -- Looking for shmat
+[2.649s] -- Looking for shmat - found
+[2.649s] -- Looking for IceConnectionNumber in ICE
+[2.790s] -- Looking for IceConnectionNumber in ICE - found
+[2.995s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[3.001s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[3.010s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[3.011s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[3.056s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[3.080s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[3.091s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[3.103s] -- Found utf8cpp: /usr/include/utf8cpp  
+[3.347s] -- Checking for module 'libusb-1.0'
+[3.396s] --   Found libusb-1.0, version 1.0.25
+[3.494s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[3.495s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[3.495s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.605s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[3.605s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.607s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[3.800s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[3.810s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.817s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.965s] -- Found Qhull version 8.0.2
+[4.102s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.203s] -- looking for PCL_COMMON
+[4.204s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[4.204s] -- looking for PCL_KDTREE
+[4.205s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[4.205s] -- looking for PCL_OCTREE
+[4.206s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[4.206s] -- looking for PCL_SEARCH
+[4.207s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[4.207s] -- looking for PCL_SAMPLE_CONSENSUS
+[4.207s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[4.208s] -- looking for PCL_FILTERS
+[4.208s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[4.209s] -- looking for PCL_2D
+[4.209s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[4.209s] -- looking for PCL_GEOMETRY
+[4.209s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[4.209s] -- looking for PCL_IO
+[4.210s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[4.210s] -- looking for PCL_FEATURES
+[4.210s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[4.210s] -- looking for PCL_ML
+[4.211s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[4.211s] -- looking for PCL_SEGMENTATION
+[4.211s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[4.212s] -- looking for PCL_VISUALIZATION
+[4.212s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[4.212s] -- looking for PCL_SURFACE
+[4.213s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[4.213s] -- looking for PCL_REGISTRATION
+[4.214s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[4.214s] -- looking for PCL_KEYPOINTS
+[4.214s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[4.215s] -- looking for PCL_TRACKING
+[4.215s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[4.215s] -- looking for PCL_RECOGNITION
+[4.216s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[4.216s] -- looking for PCL_STEREO
+[4.216s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[4.216s] -- looking for PCL_APPS
+[4.217s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[4.217s] -- looking for PCL_IN_HAND_SCANNER
+[4.217s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[4.218s] -- looking for PCL_MODELER
+[4.218s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[4.218s] -- looking for PCL_POINT_CLOUD_EDITOR
+[4.218s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[4.218s] -- looking for PCL_OUTOFCORE
+[4.218s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[4.218s] -- looking for PCL_PEOPLE
+[4.219s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[4.219s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[4.223s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[4.281s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.381s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.381s] -- Configured cppcheck include dirs: 
+[4.381s] -- Configured cppcheck exclude dirs and/or files: 
+[4.382s] -- Added test 'lint_cmake' to check CMake code style
+[4.384s] -- Added test 'uncrustify' to check C / C++ code style
+[4.384s] -- Configured uncrustify additional arguments: 
+[4.386s] -- Added test 'xmllint' to check XML markup files
+[4.388s] -- Configuring done
+[4.424s] -- Generating done
+[4.436s] -- Build files have been written to: /home/peash/sd_car/build/depth_pointcloud
+[4.453s] Invoked command in '/home/peash/sd_car/build/depth_pointcloud' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake /home/peash/sd_car/src/depth_pointcloud -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/peash/sd_car/install/depth_pointcloud
+[4.455s] Invoking command in '/home/peash/sd_car/build/depth_pointcloud': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/depth_pointcloud -- -j16 -l16
+[4.532s] [ 50%] [32mBuilding CXX object CMakeFiles/depth_to_pointcloud.dir/src/depth_pointcloud.cpp.o[0m
+[15.639s] [100%] [32m[1mLinking CXX executable depth_to_pointcloud[0m
+[16.376s] [100%] Built target depth_to_pointcloud
+[16.386s] Invoked command in '/home/peash/sd_car/build/depth_pointcloud' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --build /home/peash/sd_car/build/depth_pointcloud -- -j16 -l16
+[16.387s] Invoking command in '/home/peash/sd_car/build/depth_pointcloud': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/depth_pointcloud
+[16.395s] -- Install configuration: ""
+[16.395s] -- Execute custom install script
+[16.395s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/lib/depth_pointcloud/depth_to_pointcloud
+[16.404s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/ament_index/resource_index/package_run_dependencies/depth_pointcloud
+[16.410s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/ament_index/resource_index/parent_prefix_path/depth_pointcloud
+[16.416s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/ament_prefix_path.sh
+[16.423s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/ament_prefix_path.dsv
+[16.430s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/path.sh
+[16.438s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/environment/path.dsv
+[16.445s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.bash
+[16.451s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.sh
+[16.458s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.zsh
+[16.464s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/local_setup.dsv
+[16.470s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/package.dsv
+[16.476s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/ament_index/resource_index/packages/depth_pointcloud
+[16.482s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/cmake/depth_pointcloudConfig.cmake
+[16.489s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/cmake/depth_pointcloudConfig-version.cmake
+[16.495s] -- Symlinking: /home/peash/sd_car/install/depth_pointcloud/share/depth_pointcloud/package.xml
+[16.504s] Invoked command in '/home/peash/sd_car/build/depth_pointcloud' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/peash/sd_car/install/rqt_carla_control:/home/peash/sd_car/install/carla_waypoint_publisher:/home/peash/sd_car/install/carla_ackermann_control:/home/peash/sd_car/install/carla_ros_bridge:/home/peash/sd_car/install/carla_spawn_objects:/home/peash/sd_car/install/carla_manual_control:/home/peash/sd_car/install/carla_ad_agent:/home/peash/sd_car/install/ros_compatibility:/home/peash/sd_car/install/navigation:/home/peash/sd_car/install/carla_walker_agent:/home/peash/sd_car/install/carla_twist_to_control:/home/peash/sd_car/install/carla_run:/home/peash/sd_car/install/carla_ros_scenario_runner:/home/peash/sd_car/install/carla_common:/home/peash/sd_car/install/3d_slam:/home/peash/sim_ws/install/w25_description:/opt/ros/humble /usr/bin/cmake --install /home/peash/sd_car/build/depth_pointcloud

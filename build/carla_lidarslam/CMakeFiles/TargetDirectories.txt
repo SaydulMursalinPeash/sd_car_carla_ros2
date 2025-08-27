@@ -1,9 +1,0 @@
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/uninstall.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/carla_lidarslam_uninstall.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/test.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/edit_cache.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/rebuild_cache.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/list_install_components.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/install.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/install/local.dir
-/home/peash/sd_car/build/carla_lidarslam/CMakeFiles/install/strip.dir

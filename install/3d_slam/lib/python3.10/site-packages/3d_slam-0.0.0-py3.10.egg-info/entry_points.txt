@@ -1,0 +1,3 @@
+[console_scripts]
+odom_tf = 3d_slam.odom_tf:main
+

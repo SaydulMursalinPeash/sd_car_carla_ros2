@@ -1,0 +1,21 @@
+[1.626s] Invoking command in '/home/peash/sd_car/src/navigation': PYTHONPATH=/home/peash/sd_car/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/navigation build --build-base /home/peash/sd_car/build/navigation/build install --record /home/peash/sd_car/build/navigation/install.log --single-version-externally-managed install_data
+[1.829s] running egg_info
+[1.830s] writing ../../build/navigation/navigation.egg-info/PKG-INFO
+[1.830s] writing dependency_links to ../../build/navigation/navigation.egg-info/dependency_links.txt
+[1.830s] writing entry points to ../../build/navigation/navigation.egg-info/entry_points.txt
+[1.830s] writing requirements to ../../build/navigation/navigation.egg-info/requires.txt
+[1.830s] writing top-level names to ../../build/navigation/navigation.egg-info/top_level.txt
+[1.832s] reading manifest file '../../build/navigation/navigation.egg-info/SOURCES.txt'
+[1.833s] writing manifest file '../../build/navigation/navigation.egg-info/SOURCES.txt'
+[1.833s] running build
+[1.833s] running build_py
+[1.833s] running install
+[1.834s] running install_lib
+[1.835s] running install_data
+[1.835s] running install_egg_info
+[1.836s] removing '/home/peash/sd_car/install/navigation/lib/python3.10/site-packages/navigation-0.0.0-py3.10.egg-info' (and everything under it)
+[1.837s] Copying ../../build/navigation/navigation.egg-info to /home/peash/sd_car/install/navigation/lib/python3.10/site-packages/navigation-0.0.0-py3.10.egg-info
+[1.837s] running install_scripts
+[1.858s] Installing navigation_hmi script to /home/peash/sd_car/install/navigation/lib/navigation
+[1.858s] writing list of installed files to '/home/peash/sd_car/build/navigation/install.log'
+[1.880s] Invoked command in '/home/peash/sd_car/src/navigation' returned '0': PYTHONPATH=/home/peash/sd_car/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/peash/sd_car/install/navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/navigation build --build-base /home/peash/sd_car/build/navigation/build install --record /home/peash/sd_car/build/navigation/install.log --single-version-externally-managed install_data

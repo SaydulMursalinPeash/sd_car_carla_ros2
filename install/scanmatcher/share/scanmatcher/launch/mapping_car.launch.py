@@ -1,1 +1,0 @@
-/home/peash/sd_car/src/lidarslam_ros2/scanmatcher/launch/mapping_car.launch.py

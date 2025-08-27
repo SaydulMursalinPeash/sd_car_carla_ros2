@@ -50,7 +50,7 @@ CMAKE_AR:FILEPATH=/usr/bin/ar
 
 //Choose the type of build, options are: None Debug Release RelWithDebInfo
 // MinSizeRel ...
-CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_BUILD_TYPE:STRING=
 
 //Enable/Disable color output during build.
 CMAKE_COLOR_MAKEFILE:BOOL=ON
@@ -385,7 +385,7 @@ carla_msgs_BINARY_DIR:STATIC=/home/peash/sd_car/build/carla_msgs
 carla_msgs_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-carla_msgs_SOURCE_DIR:STATIC=/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs
+carla_msgs_SOURCE_DIR:STATIC=/home/peash/sd_car/src/carla-ros-bridge/carla_msgs
 
 //Dependencies for the target
 carla_msgs__rosidl_generator_c_LIB_DEPENDS:STATIC=general;builtin_interfaces::builtin_interfaces__rosidl_generator_c;general;std_msgs::std_msgs__rosidl_generator_c;general;geometry_msgs::geometry_msgs__rosidl_generator_c;general;diagnostic_msgs::diagnostic_msgs__rosidl_generator_c;general;rosidl_runtime_c::rosidl_runtime_c;general;rcutils::rcutils;
@@ -586,7 +586,7 @@ CMAKE_GENERATOR_PLATFORM:INTERNAL=
 CMAKE_GENERATOR_TOOLSET:INTERNAL=
 //Source directory with the top level CMakeLists.txt file for this
 // project
-CMAKE_HOME_DIRECTORY:INTERNAL=/home/peash/sd_car/src/carla-ros-bridge/ros-carla-msgs
+CMAKE_HOME_DIRECTORY:INTERNAL=/home/peash/sd_car/src/carla-ros-bridge/carla_msgs
 //Install .so files without execute permission.
 CMAKE_INSTALL_SO_NO_EXE:INTERNAL=1
 //ADVANCED property for variable: CMAKE_LINKER

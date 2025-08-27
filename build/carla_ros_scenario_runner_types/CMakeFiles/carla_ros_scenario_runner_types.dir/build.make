@@ -84,6 +84,8 @@ CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/
 CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/Point32.idl
 CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/PointStamped.idl
 CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/Polygon.idl
+CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstance.idl
+CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/PolygonInstanceStamped.idl
 CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/PolygonStamped.idl
 CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/Pose.idl
 CMakeFiles/carla_ros_scenario_runner_types: /opt/ros/humble/share/geometry_msgs/msg/Pose2D.idl

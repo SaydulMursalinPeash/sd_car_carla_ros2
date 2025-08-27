@@ -1,0 +1,98 @@
+# # Octomap Server Configuration
+# octomap_server:
+#   ros__parameters:
+#     resolution: 0.2
+#     frame_id: "map"
+#     base_frame_id: "hero"
+#     height_map: true
+#     colored_map: false
+#     occupancy_min_z: -2.0
+#     occupancy_max_z: 10.0
+#     sensor_model:
+#       max_range: 100.0
+#       hit: 0.7
+#       miss: 0.4
+#       min: 0.12
+#       max: 0.97
+
+# # Pointcloud to Laserscan Configuration
+# pointcloud_to_laserscan:
+#   ros__parameters:
+#     target_frame: "hero"
+#     transform_tolerance: 0.01
+#     min_height: -0.5
+#     max_height: 2.0
+#     angle_min: -3.14159
+#     angle_max: 3.14159
+#     angle_increment: 0.0087
+#     scan_time: 0.1
+#     range_min: 0.1
+#     range_max: 100.0
+#     use_inf: true
+
+# # Static Transform Configuration
+# static_transform:
+#   ros__parameters:
+#     translation:
+#       x: 0.0
+#       y: 0.0
+#       z: 2.0
+#     rotation:
+#       x: 0.0
+#       y: 0.0
+#       z: 0.0
+
+# # Topic Remappings
+# remappings:
+#   lidar_topic: "/carla/hero/lidar"
+#   scan_topic: "/scan"
+
+# # Frame Names
+# frames:
+#   base_frame: "hero"
+#   lidar_frame: "hero/lidar"
+#   map_frame: "map"
+
+# Octomap Server Configuration
+octomap_server:
+  ros__parameters:
+    resolution: 0.2
+    frame_id: "map"
+    base_frame_id: "hero"
+    height_map: true
+    colored_map: false
+    occupancy_min_z: -2.0
+    occupancy_max_z: 10.0
+    sensor_model:
+      max_range: 100.0
+      hit: 0.7
+      miss: 0.4
+      min: 0.12
+      max: 0.97
+
+# Pointcloud to Laserscan Configuration
+pointcloud_to_laserscan:
+  ros__parameters:
+    target_frame: "hero"
+    transform_tolerance: 0.01
+    min_height: -0.5
+    max_height: 2.0
+    angle_min: -3.14159
+    angle_max: 3.14159
+    angle_increment: 0.0087
+    scan_time: 0.1
+    range_min: 0.1
+    range_max: 100.0
+    use_inf: true
+
+# Static Transform Configuration (if you have a static transform publisher node)
+static_transform_publisher:
+  ros__parameters:
+    translation:
+      x: 0.0
+      y: 0.0
+      z: 2.0
+    rotation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
